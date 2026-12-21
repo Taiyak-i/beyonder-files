@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyonder File</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="view-sheet">
+  <header class="topbar">
+    <a class="brand" href="#/characters" title="All characters">
+      <span class="brand-mark">&#9737;</span>
+      <h1>Beyonder File</h1>
+    </a>
+
+    <!-- Characters folder status (both views) -->
+    <button id="btn-folder" type="button" class="folder-btn"></button>
+    <input id="folder-input" type="file" webkitdirectory multiple hidden>
+
+    <!-- Toolbar shown on a character sheet -->
+    <div class="toolbar sheet-only">
+      <a class="btn-like" href="#/characters">&#8592; Characters</a>
+      <button id="btn-export" type="button" title="Save this character as a file">Save File</button>
+      <button id="btn-print" type="button">Print</button>
+      <span id="save-status" class="save-status">Saved</span>
+    </div>
+
+    <!-- Toolbar shown on the character list -->
+    <div class="toolbar roster-only">
+      <button id="btn-new" type="button" class="primary">+ New Character</button>
+      <label class="btn-like" for="file-import">Import</label>
+      <input id="file-import" type="file" accept=".json,application/json" hidden>
+    </div>
+  </header>
+  <div id="storage-warning" class="storage-warning" role="alert" hidden>
+    <span id="storage-warning-text"></span>
+    <button type="button" id="btn-dismiss-warning" class="warning-close" title="Dismiss" aria-label="Dismiss warning">&times;</button>
+  </div>
+
+  <!-- ================= CHARACTER LIST ================= -->
+  <main id="view-roster" class="roster roster-only">
+    <div class="roster-head">
+      <h2>Characters</h2>
+      <span id="roster-count" class="muted"></span>
+    </div>
+    <p class="roster-flash" id="roster-flash" role="status" hidden></p>
+    <section class="folder-panel" id="folder-panel">
+      <div class="folder-text">
+        <h3 id="folder-title">Characters Folder</h3>
+        <p id="folder-desc"></p>
+      </div>
+      <div class="folder-actions" id="folder-actions"></div>
+    </section>
+    <div id="roster-list" class="roster-list"></div>
+    <p class="foot" id="roster-foot"></p>
+  </main>
+
+  <!-- ================= CHARACTER SHEET ================= -->
+  <main id="view-sheet" class="sheet sheet-only">
+
+    <!-- Sheet actions -->
+    <div class="sheet-actions">
+      <div class="action-group">
+        <button type="button" id="btn-collapse-all" title="Collapse every tab">&#9652; Collapse All</button>
+        <button type="button" id="btn-expand-all" title="Open every tab">&#9662; Open All</button>
+      </div>
+      <div class="action-group">
+        <button type="button" id="btn-short-rest" title="Recover half of your max HP and Spirituality">Short Rest</button>
+        <button type="button" id="btn-long-rest" class="primary" title="Recover all HP and Spirituality">Long Rest</button>
+      </div>
+      <p class="rest-note" id="rest-note" role="status"></p>
+    </div>
+
+    <!-- Top column (full width) -->
+    <div class="column top" data-column="top">
+      <div class="top-pair">
+      <section class="card identity-card" data-card="identity">
+        <header class="card-head"><h3>Identity</h3></header>
+        <div class="card-body">
+          <div class="identity">
+            <div class="field">
+              <label for="charName">Character Name</label>
+              <div class="name-row">
+                <input id="charName" data-bind="charName" type="text" placeholder="Klein Moretti">
+                <button type="button" class="name-roll" id="btn-random-name" title="Pick a random name" aria-label="Pick a random name">🎲</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="player">Player</label>
+              <input id="player" data-bind="player" type="text">
+            </div>
+            <div class="field">
+              <label for="codeName">Code Name</label>
+              <input id="codeName" data-bind="codeName" type="text" placeholder="The Fool">
+            </div>
+            <div class="field">
+              <label for="pathway">Pathway</label>
+              <select id="pathway" data-bind="pathway"></select>
+            </div>
+          </div>
+
+          <!-- Organizations sub-tab -->
+          <section class="card subcard" data-card="organizations">
+            <header class="card-head"><h3>Organizations</h3></header>
+            <div class="card-body">
+              <div class="org-header"><span>Organization</span><span>Role</span><span></span></div>
+              <ul id="org-list" class="org-list"></ul>
+              <button type="button" id="btn-add-org" class="add-btn">+ Add Organization</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="card" data-card="hp">
+        <header class="card-head"><h3>Hit Points</h3></header>
+        <div class="card-body">
+          <div class="tracker three">
+            <div class="field">
+              <span class="label">Max</span>
+              <output id="hpMax-val" class="readout">0</output>
+            </div>
+            <div class="field">
+              <label for="hpCur">Current</label>
+              <input id="hpCur" data-bind="hpCur" type="number">
+            </div>
+            <div class="field">
+              <label for="hpTemp">Temp</label>
+              <input id="hpTemp" data-bind="hpTemp" type="number">
+            </div>
+          </div>
+          <div class="bar"><div class="bar-fill hp" id="hp-bar"></div><div class="bar-fill temp" id="hp-temp-bar"></div></div>
+          <div class="adjust">
+            <input id="hp-amount" type="number" min="0" placeholder="Amount" aria-label="HP amount">
+            <button type="button" class="dmg" id="hp-damage">Damage</button>
+            <button type="button" class="heal" id="hp-heal">Heal</button>
+            <button type="button" id="hp-settemp">Set Temp</button>
+          </div>
+          <p class="tracker-note" id="hp-note"></p>
+          <div class="defenses">
+            <div class="field">
+              <label for="resistances">Resistances</label>
+              <input id="resistances" data-bind="resistances" type="text" placeholder="e.g. fire, cold">
+            </div>
+            <div class="field">
+              <label for="immunities">Immunities</label>
+              <input id="immunities" data-bind="immunities" type="text" placeholder="e.g. poison, charmed">
+            </div>
+            <div class="field">
+              <label for="vulnerabilities">Vulnerabilities</label>
+              <input id="vulnerabilities" data-bind="vulnerabilities" type="text" placeholder="e.g. radiant">
+            </div>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <section class="card pathway-card" data-card="pathway">
+        <header class="card-head"><h3>Pathway</h3></header>
+        <div class="card-body">
+          <div class="pathway-banner">
+            <div class="banner-title">
+              <span class="banner-label">Current Potion</span>
+              <h2 id="banner-name">—</h2>
+              <p id="banner-path">—</p>
+            </div>
+            <ol class="sequence-ladder" id="sequence-ladder"></ol>
+          </div>
+
+          <!-- Formula sub-tab -->
+          <section class="card subcard" data-card="formula">
+            <header class="card-head"><h3>Formula</h3></header>
+            <div class="card-body">
+              <p class="hint formula-hint">Reveal a Sequence's formula once your character obtains it in the game. Check off ingredients and the ritual as you gather and complete them.</p>
+              <div id="formula-list" class="formula-list"></div>
+              <p class="source">Ingredients from the <a href="https://lordofthemysteries.fandom.com/wiki/Pathways" target="_blank" rel="noopener">Lord of the Mysteries Wiki</a>; rituals summarized.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <div class="columns">
+      <!-- LEFT -->
+      <div class="column" data-column="left">
+        <section class="card" data-card="abilities">
+          <header class="card-head"><h3>Ability Scores</h3></header>
+          <div class="card-body">
+            <div class="abilities" id="abilities"></div>
+
+            <!-- Skill Check sub-tab -->
+            <section class="card subcard" data-card="skillCheck">
+              <header class="card-head"><h3>Skill Check</h3></header>
+              <div class="card-body skill-check">
+                <div class="sc-row">
+                  <div class="field">
+                    <label for="sc-ability">Ability</label>
+                    <select id="sc-ability"></select>
+                  </div>
+                  <label class="check" title="Add your proficiency bonus"><input type="checkbox" id="sc-prof"> Proficiency</label>
+                  <label class="check" title="Add double your proficiency bonus"><input type="checkbox" id="sc-exp"> Expertise</label>
+                </div>
+                <div class="field">
+                  <label for="sc-extra">Other Bonuses &amp; Dice</label>
+                  <input id="sc-extra" type="text" placeholder="e.g. +2, 1d4, +1d6-1" autocomplete="off">
+                </div>
+                <div class="sc-foot">
+                  <span class="sc-total"><span class="label">Bonus</span> <span id="sc-total" class="big">+0</span></span>
+                  <button type="button" id="sc-roll" class="primary">Roll Check</button>
+                </div>
+                <p class="tracker-note" id="sc-note"></p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="card" data-card="saves">
+          <header class="card-head"><h3>Saving Throws</h3></header>
+          <div class="card-body">
+            <ul class="saves" id="saves"></ul>
+
+            <section class="card subcard" data-card="deathSaves">
+              <header class="card-head"><h3>Death Saves</h3></header>
+              <div class="card-body">
+                <div class="ds-row"><span class="label">Successes</span><span class="pips success" id="ds-success"></span></div>
+                <div class="ds-row"><span class="label">Failures</span><span class="pips fail" id="ds-fail"></span></div>
+                <div class="ds-actions">
+                  <button type="button" id="ds-roll">Roll Death Save</button>
+                  <button type="button" id="ds-reset">Reset</button>
+                </div>
+                <p class="tracker-note" id="ds-note"></p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="card" data-card="conditions">
+          <header class="card-head"><h3>Conditions <span class="pill" id="cond-count"></span></h3></header>
+          <div class="card-body">
+            <div class="conditions" id="conditions"></div>
+            <ul class="condition-effects" id="condition-effects"></ul>
+
+            <section class="card subcard" data-card="exhaustion">
+              <header class="card-head"><h3>Exhaustion <span class="pill" id="exh-level"></span></h3></header>
+              <div class="card-body">
+                <ol class="exhaustion" id="exhaustion"></ol>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="card" data-card="sanity">
+          <header class="card-head"><h3>Sanity &amp; Digestion</h3></header>
+          <div class="card-body">
+            <div class="field">
+              <label for="sanity">Sanity</label>
+              <input id="sanity" data-bind="sanity" type="range" min="0" max="100">
+              <div class="range-readout"><span id="sanity-val">100</span> / 100 <span id="sanity-state" class="state"></span></div>
+              <div class="adjust two">
+                <input id="sanity-amount" type="number" min="0" placeholder="Amount" aria-label="Sanity amount">
+                <button type="button" class="dmg" id="sanity-sub">Reduce</button>
+                <button type="button" class="heal" id="sanity-add">Add</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="digestion">Potion Digestion</label>
+              <input id="digestion" data-bind="digestion" type="range" min="0" max="100">
+              <div class="range-readout"><span id="digestion-val">0</span>%</div>
+              <div class="adjust two">
+                <input id="digestion-amount" type="number" min="0" placeholder="Amount" aria-label="Digestion amount">
+                <button type="button" class="dmg" id="digestion-sub">Reduce</button>
+                <button type="button" class="heal" id="digestion-add">Add</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- CENTER -->
+      <div class="column" data-column="center">
+        <section class="card" data-card="combat">
+          <header class="card-head"><h3>Combat</h3></header>
+          <div class="card-body">
+            <div class="stat-row">
+              <div class="stat-box">
+                <span class="label">Armor Class</span>
+                <span class="big" id="ac-val">10</span>
+              </div>
+              <div class="stat-box">
+                <span class="label">Initiative</span>
+                <button type="button" class="roll-stat" id="initiative" title="Roll initiative">+0</button>
+              </div>
+              <div class="stat-box">
+                <label for="speed">Speed</label>
+                <input id="speed" data-bind="speed" type="number">
+              </div>
+              <div class="stat-box">
+                <span class="label">Proficiency</span>
+                <span class="big" id="prof">+2</span>
+              </div>
+            </div>
+            <div class="turn-economy" id="turn-economy" title="Angels and gods act more often: from Sequence 3 you get extra Actions, Bonus Actions and Reactions each turn.">
+              <span class="te-label">Each turn</span>
+              <span class="te-item"><b id="te-action">1</b> Action</span>
+              <span class="te-item"><b id="te-bonus">1</b> Bonus Action</span>
+              <span class="te-item"><b id="te-reaction">1</b> Reaction</span>
+            </div>
+
+            <!-- Armor sub-tab -->
+            <section class="card subcard" data-card="armor">
+              <header class="card-head"><h3>Armor</h3></header>
+              <div class="card-body armor">
+                <div class="armor-row">
+                  <div class="field armor-type">
+                    <label for="armor-type">Armor</label>
+                    <select id="armor-type"></select>
+                  </div>
+                  <label class="check"><input type="checkbox" id="armor-shield"> Shield (+2)</label>
+                  <div class="field armor-bonus">
+                    <label for="armor-bonus">Other Bonus</label>
+                    <input id="armor-bonus" type="number" placeholder="0">
+                  </div>
+                </div>
+                <div class="armor-row" id="armor-custom" hidden>
+                  <div class="field">
+                    <label for="armor-base">Base AC</label>
+                    <input id="armor-base" type="number">
+                  </div>
+                  <div class="field">
+                    <label for="armor-dex">Dexterity</label>
+                    <select id="armor-dex">
+                      <option value="full">Add full Dexterity</option>
+                      <option value="max2">Add Dexterity (max +2)</option>
+                      <option value="none">No Dexterity</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="armor-breakdown" id="armor-breakdown"></p>
+              </div>
+            </section>
+
+            <!-- Hit Bonus & Save DC entries (built by sheet.js) -->
+            <div id="attack-list" class="attack-list"></div>
+            <button type="button" id="btn-add-attack" class="add-btn">+ Add Hit Bonus &amp; Save DC</button>
+          </div>
+        </section>
+
+
+        <section class="card" data-card="spirituality">
+          <header class="card-head"><h3>Spirituality</h3></header>
+          <div class="card-body">
+            <div class="tracker">
+              <div class="field">
+                <span class="label">Max</span>
+                <output id="spMax-val" class="readout">0</output>
+              </div>
+              <div class="field">
+                <label for="spCur">Current</label>
+                <input id="spCur" data-bind="spCur" type="number">
+              </div>
+            </div>
+            <div class="bar"><div class="bar-fill sp" id="sp-bar"></div></div>
+            <div class="adjust">
+              <input id="sp-amount" type="number" min="0" placeholder="Amount" aria-label="Spirituality amount">
+              <button type="button" class="dmg" id="sp-spend">Spend</button>
+              <button type="button" class="heal" id="sp-restore">Restore</button>
+            </div>
+            <p class="tracker-note" id="sp-note"></p>
+          </div>
+        </section>
+
+
+        <section class="card" data-card="beyonderAbilities">
+          <header class="card-head"><h3>Beyonder Abilities</h3></header>
+          <div class="card-body">
+            <section class="card subcard" data-card="potionAbilities">
+              <header class="card-head"><h3>From Your Potions</h3></header>
+              <div class="card-body">
+                <div id="potion-abilities" class="potion-abilities"></div>
+                <p class="source">Summarized from the <a href="https://lordofthemysteries.fandom.com/wiki/Pathways" target="_blank" rel="noopener">Lord of the Mysteries Wiki</a>.</p>
+              </div>
+            </section>
+            <label for="abilitiesText" class="sub-label">Other Abilities &amp; Notes</label>
+            <textarea id="abilitiesText" data-bind="abilitiesText" rows="5" placeholder="Extra powers, Sealed Artifact abilities, house rules…"></textarea>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="column" data-column="right">
+        <section class="card dice" data-card="dice">
+          <header class="card-head"><h3>Dice</h3></header>
+          <div class="card-body">
+            <div class="dice-buttons" id="dice-buttons"></div>
+            <div class="custom-roll">
+              <input id="custom-roll" type="text" placeholder="e.g. 2d6+3" aria-label="Custom roll">
+              <button type="button" id="btn-custom-roll">Roll</button>
+            </div>
+            <div class="adv-toggle" role="radiogroup" aria-label="d20 mode">
+              <label><input type="radio" name="advmode" value="normal" checked> Normal</label>
+              <label><input type="radio" name="advmode" value="adv"> Adv.</label>
+              <label><input type="radio" name="advmode" value="dis"> Disadv.</label>
+            </div>
+            <div class="roll-result" id="roll-result">
+              <span class="roll-total">—</span>
+              <span class="roll-detail">Click an ability, save, check or die to roll.</span>
+            </div>
+            <div class="log-head">
+              <span class="label">Previous Rolls</span>
+              <button type="button" id="btn-clear-rolls" class="clear-btn">Clear Rolls</button>
+            </div>
+            <ul class="roll-log" id="roll-log"></ul>
+          </div>
+        </section>
+
+        <section class="card" data-card="inventory">
+          <header class="card-head"><h3>Inventory &amp; Artifacts</h3></header>
+          <div class="card-body">
+            <section class="card subcard" data-card="inv-items">
+              <header class="card-head"><h3>Inventory <span class="pill" id="count-inventoryItems"></span></h3></header>
+              <div class="card-body">
+                <ul class="item-list" id="list-inventoryItems"></ul>
+                <button type="button" class="add-btn" data-add="inventoryItems">+ Add Item</button>
+              </div>
+            </section>
+            <section class="card subcard" data-card="inv-artifacts">
+              <header class="card-head"><h3>Artifacts <span class="pill" id="count-artifacts"></span></h3></header>
+              <div class="card-body">
+                <ul class="item-list" id="list-artifacts"></ul>
+                <button type="button" class="add-btn" data-add="artifacts">+ Add Artifact</button>
+              </div>
+            </section>
+            <section class="card subcard" data-card="inv-money">
+              <header class="card-head"><h3>Money</h3></header>
+              <div class="card-body">
+                <ul class="money-list" id="money-list"></ul>
+                <button type="button" class="add-btn" id="btn-add-money">+ Add Currency</button>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="card" data-card="acting">
+          <header class="card-head"><h3>Acting Principles</h3></header>
+          <div class="card-body">
+            <textarea data-bind="acting" rows="7" aria-label="Acting Principles" placeholder="How your character 'acts' the potion name to digest it."></textarea>
+          </div>
+        </section>
+
+        <section class="card" data-card="notes">
+          <header class="card-head"><h3>Notes &amp; Backstory</h3></header>
+          <div class="card-body">
+            <textarea data-bind="notes" rows="10" aria-label="Notes and Backstory"></textarea>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/pathways.js"></script>
+  <script src="assets/js/names.js"></script>
+  <script src="assets/js/abilities.js"></script>
+  <script src="assets/js/formulas.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/folder.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/sheet.js"></script>
+  <script src="assets/js/roster.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

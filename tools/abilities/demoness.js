@@ -1,0 +1,123 @@
+({
+9: [
+ {n:"Assassin's Body", a:"Passive", sp:0, d:"Always", t:"You gain +1 Dexterity and +10 ft speed."},
+ {n:"Body Control", a:"Bonus Action", sp:0, d:"10 minutes", t:"Slow your heartbeat and breathing so you seem dead, or hold your breath."},
+ {n:"Feather Fall", a:"Passive", sp:0, d:"Always", t:"You take no damage from falls of up to 60 ft."},
+ {n:"Glide", a:"Reaction", sp:0, d:"While falling", t:"Float down like a feather: fall only 60 ft per round and drift up to 30 ft sideways."},
+ {n:"Mighty Blow", a:"Free", sp:0, d:"Instant", u:"Once per turn", t:"Pour all your strength into one melee hit: +1d8 damage, or +2d8 if the target didn't notice you. Sequence 9–8 creatures have disadvantage on any reaction to dodge it."},
+ {n:"Heightened Senses", a:"Passive", sp:0, d:"Always", t:"You have darkvision out to 60 ft and advantage on Mind checks that rely on sight or hearing."},
+ {n:"Shadow Concealment", a:"Bonus Action", sp:1, d:"While you stay in shadow", t:"Hide inside darkness or a shadow. You're invisible while in it, as long as you move no more than half your speed."}
+],
+8: [
+ {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Constitution and +5 ft speed."},
+ {n:"Instigation", a:"Action", sp:1, d:"Its next turn", t:"Stir up the violent desires of a creature within 30 ft (Mind save). On a failure, on its next turn it acts on a violent impulse, such as attacking someone nearby."},
+ {n:"Read Desires", a:"Passive", sp:0, d:"Always", t:"You sense the emotions, desires and malice of creatures within 30 ft, and you seem trustworthy: advantage on Social checks to gain someone's trust."},
+ {n:"Planting Thoughts", a:"Action", sp:1, d:"1 day", t:"After talking with a creature, plant an idea in its head (Mind save). Within a day it acts on it (starts a fight, commits a crime, believes a lie) and never suspects you."}
+],
+7: [
+ {n:"Becoming a Witch", a:"Passive", sp:0, d:"Permanent", t:"You become female. If you keep up a male identity, you lose 1d4 Sanity each week you maintain it."},
+ {n:"Charm", a:"Passive", sp:0, d:"Always", t:"You grow more beautiful and alluring: +1 Social and advantage on Social checks to charm or persuade."},
+ {n:"Black Flame Weapon", a:"Bonus Action", sp:2, d:"1 minute", t:"Coat a weapon in black flame that burns spirits and can't be put out with water. Hits deal an extra 1d8 necrotic damage; once, you can detonate the flame inside a target for an extra 2d8 necrotic."},
+ {n:"Black Flame Ball", a:"Action", sp:2, d:"Instant", t:"Throw a compressed ball of black flame at a point within 60 ft: 3d6 necrotic damage in a 5-ft radius (Dexterity save for half). Spirits take double damage."},
+ {n:"Erase Traces", a:"Action", sp:2, d:"Instant", t:"Burn away your blood, hair and fingerprints so nobody can track or curse you through them."},
+ {n:"Frost Floor", a:"Action", sp:1, d:"1 minute", t:"Ice a 15-ft area. Creatures there make a Dexterity save or fall prone."},
+ {n:"Frost Prison", a:"Action", sp:1, d:"1 minute", t:"Encase a creature within 30 ft in frost (Strength save or restrained)."},
+ {n:"Frost Armor", a:"Bonus Action", sp:1, d:"10 minutes", t:"Wrap yourself in frost: +2 AC and resistance to cold."},
+ {n:"Freezing Wind", a:"Action", sp:1, d:"Instant", t:"A 15-ft cone of icy wind: 2d6 cold damage (Constitution save for half)."},
+ {n:"Frost Tricks", a:"Action", sp:1, d:"Instant", t:"Freeze a lock into a working key, or chill a corpse so it can't rise as undead."},
+ {n:"Mirror Substitute", a:"Reaction", sp:2, d:"Instant", t:"Your Mirror Self takes one hit that would kill you, and you take no damage from it. You can use this as long as you have Spirituality left."},
+ {n:"Lend a Mirror Self", a:"Action", sp:2, d:"1 hour", t:"With a creature's blood or hair, give it a Mirror Substitute of its own (within 100 ft)."},
+ {n:"Mirror Hiding", a:"Bonus Action", sp:1, d:"1 round", t:"Step into a mirror and hide inside it."},
+ {n:"Mirror Sense", a:"Passive", sp:0, d:"Always", t:"You sense every mirror within 100 ft, and can project your reflection into a mirror you know."},
+ {n:"Burning Curse", a:"Ritual (10 min)", sp:2, d:"1 minute", t:"Curse a creature through its blood, hair or a flesh doll, then burn the medium. It catches fire from within: 3d6 fire damage each round (Constitution save each round ends it). Slower ritual curses can kill over days; a Bloodline Curse strikes anyone of that blood."},
+ {n:"Witch's Rituals", a:"Ritual (1 min)", sp:1, d:"Varies", t:"With powders and words: swap places with a staff, summon ghostly decoys, turn invisible for 10 minutes, send a message through hair, ice or flame, or call a spirit."},
+ {n:"Mirror Divination", a:"Passive", sp:0, d:"Always", t:"You have advantage on divination using mirrors or staffs."},
+ {n:"Divination Jamming", a:"Action", sp:2, d:"1 hour", t:"Make another creature's divination fail."}
+],
+6: [
+ {n:"Binding Threads", a:"Action", sp:3, d:"1 minute", t:"Spin near-invisible silk from your hair to bind a creature within 60 ft (Strength save or restrained). It also makes a Mind save or is overwhelmed with pleasure and incapacitated until the end of its next turn."},
+ {n:"Tripwires", a:"Action", sp:1, d:"1 day", t:"String threads across an area. You know the size and direction of anything that breaks them."},
+ {n:"Healing Cocoon", a:"Action", sp:3, d:"Until you leave", t:"Wrap yourself in a silk cocoon: +5 AC, and you regain 2d8 HP each round, but you can't act."},
+ {n:"Inner Flame", a:"Reaction", sp:3, d:"Instant", t:"Burn black flame inside yourself to end one curse or negative condition on you."},
+ {n:"Perfect Stealth", up:true, a:"Bonus Action", sp:1, d:"10 minutes", t:"Turn invisible or shadow-hide without powder or words. You leave no tracks, scent or spiritual trace."},
+ {n:"Throat Control", a:"Passive", sp:0, d:"Always", t:"You can throw your voice and mimic sounds."},
+ {n:"Addictive Allure", up:true, a:"Passive", sp:0, d:"Always", t:"Creatures attracted to you have disadvantage on saves against your charm and Instigation. Those who habitually indulge their desires must succeed on a Mind save to refuse your requests."},
+ {n:"Black Flame Bullets", a:"Action", sp:3, d:"Instant", t:"Fire 7 black flame bullets: each is a Beyonder Attack within 60 ft for 2d8 necrotic damage."},
+ {n:"Mirror Trap", a:"Action", sp:3, d:"Until released", t:"Trap a spirit inside a frosted mirror ringed with fire (Magic save)."},
+ {n:"Ice Shell", a:"Reaction", sp:3, d:"1 round", t:"Encase yourself in ice: resist all damage until your next turn."},
+ {n:"Frost Spear", a:"Action", sp:3, d:"Instant", t:"Hurl a frost spear within 60 ft: 4d6 cold damage, and its speed drops to 0 until its next turn (Constitution save for half and no slow)."},
+ {n:"Reflection Curse", a:"Action", sp:3, d:"1 minute", t:"Curse a creature whose full reflection you can see in a mirror. It takes 1d8 fire damage at the start of each turn (Magic save ends it)."},
+ {n:"Mirror Substitute", up:true, a:"Reaction", sp:2, d:"Instant", t:"When your Mirror Substitute triggers, you also regain 2d8 HP."}
+],
+5: [
+ {n:"Living Hair", a:"Passive", sp:0, d:"Always", t:"Your hair is a weapon: attack with it at 10-ft reach for 1d8 piercing + 1d8 fire damage. Scars and minor wounds vanish overnight."},
+ {n:"Hair Parry", a:"Reaction", sp:0, d:"Instant", t:"Deflect a bullet or other projectile with your hair: reduce its damage by 3d8."},
+ {n:"Disease", a:"Action", sp:4, d:"1 minute", t:"Release germs in a 100-ft radius that drift with the wind. Each round creatures make a Constitution save. After 1 failure they're poisoned (fever), after 2 they take 3d6 poison damage each round, after 3 they drop to 0 HP. Fire kills the germs, undead can't catch them, and you're immune."},
+ {n:"Thread Hands", up:true, a:"Passive", sp:0, d:"Always", t:"Your threads act as 3 extra hands that can carry objects and use simple items. Lit threads burn away germs and decay."},
+ {n:"Active Charm", up:true, a:"Action", sp:4, d:"1 hour", t:"With a glance, gesture or word, charm a creature within 60 ft (Social save). It won't harm you and may give up the fight. Daily contact for a month makes it truly fall in love."},
+ {n:"Reflected Curse", up:true, a:"Action", sp:4, d:"1 hour", t:"Burn a body part you see reflected in a mirror: 4d6 fire damage and the creature can't use that part (Constitution save for half and no loss)."},
+ {n:"Frozen Halo", a:"Action", sp:4, d:"Instant", t:"A blue halo freezes a 30-ft radius: 6d6 cold damage and speed drops to 0 until their next turn (Constitution save for half and no slow)."},
+ {n:"Ice Dome", a:"Action", sp:2, d:"1 minute", t:"Raise a dome of ice that gives full cover to up to 3 creatures."},
+ {n:"Unseen Witch", up:true, a:"Passive", sp:0, d:"Always", t:"Your invisibility now fools danger sense and spiritual perception, though strong emotions can still give you away."},
+ {n:"Mirror Maze", a:"Action", sp:4, d:"Until escaped", t:"Trap creatures in a maze inside the Mirror World. Each makes a Mind save at the end of its turn to escape."},
+ {n:"Mirror Eyes", a:"Bonus Action", sp:2, d:"1 minute", t:"Your eyes become mirrors: you see through smoke, dust and invisibility. Cameras and recordings never capture you."}
+],
+4: [
+ {n:"Plague", a:"Action", sp:6, d:"1 hour", t:"Release one plague (only one at a time) up to 2 miles, carried by fog. Choose: Weakness (Strength and SP halved; even infects the dead), Stiffening (half speed, no reactions), or Organ Rot (8d8 necrotic damage each round, Constitution save for half). It only affects creatures with spirituality. Fire and frost clear it."},
+ {n:"New Strain", a:"Ritual (1 week)", sp:6, d:"Permanent", t:"Research and invent a new plague with an effect you design with the GM."},
+ {n:"Petrifying Hair", up:true, a:"Passive", sp:0, d:"Always", t:"A creature restrained by your hair makes a Constitution save each turn. After 2 failures it turns to stone."},
+ {n:"Overwhelming Charm", up:true, a:"Action", sp:6, d:"1 day", t:"Mid-Sequence creatures that see you make a Social save or fall in love (charmed, addictively). Stronger creatures are stunned for 1 round instead. Darkness doesn't hide your charm."},
+ {n:"Ice Amulet", a:"Ritual (10 min)", sp:6, d:"1 day", t:"Make an ice amulet that lets the wearer travel through the Mirror World."},
+ {n:"Ice Spear Forest", a:"Action", sp:6, d:"Instant", t:"Ice spears burst up across a 30-ft area: 8d8 piercing + cold damage (Dexterity save for half)."},
+ {n:"Sea of Black Flame", a:"Action", sp:6, d:"1 minute", t:"Flood an area with black flame that can spread your plague or spare creatures you choose: 6d8 necrotic damage per turn."},
+ {n:"Unbreakable Curse", up:true, a:"Passive", sp:0, d:"Always", t:"A curse you finish before the target swaps out can't be passed to a substitute, even a paper figure."},
+ {n:"Mirror Projection", a:"Action", sp:6, d:"10 minutes", t:"Project up to 3 copies of yourself through mirrors anywhere in a city. Each is one Sequence lower than you and has half your HP."},
+ {n:"Mirror Network", a:"Passive", sp:0, d:"Always", t:"You can find any mirror within 3 miles, send cursed messages through it, and seal an area off with a Mirror World barrier."},
+ {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Become an incomplete Gorgon with hair like venomous snakes. Creatures that see you make a Mind save or are incapacitated by pleasure and pain for 1 round. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
+],
+3: [
+ {n:"Mirror Self", a:"Passive", sp:0, d:"Always", t:"You exist both inside and outside mirrors."},
+ {n:"Fixed State", a:"Ritual (1 hour)", sp:8, d:"Permanent", t:"Fix your body in a Mirror Person so you stop aging."},
+ {n:"Hold the Line", a:"Action", sp:8, d:"30 minutes", t:"Fix an ally's state: its HP can't drop below its current value."},
+ {n:"Mirror Revival", a:"Passive", sp:0, d:"Always", t:"When you die, a Mirror Person splits off and revives you within a minute at half HP. In a room full of mirrors, you can't truly die while one survives."},
+ {n:"Hidden Mirror Person", a:"Ritual (1 hour)", sp:8, d:"Permanent", t:"Make a sleeping Mirror Person hidden in a mirror (1 now, 2 once digested). It revives you in about an hour, even after death in the Underworld. Loss of control, Seeds of Malice or a Mental Plague can still reach it."},
+ {n:"Spreading Stone", up:true, a:"Action", sp:8, d:"1 minute", t:"Petrification spreads across a 60-ft area or through your threads. Creatures make a Constitution save each turn and turn to stone after 3 failures. You can even petrify fire or moonlight."},
+ {n:"Charm of Every Age", up:true, a:"Action", sp:8, d:"1 round", t:"Stop the thoughts of a strong-willed creature (Social save or stunned). Creatures whose emotions are shaken save with disadvantage. Over months, even Angels may fall for you."},
+ {n:"Greater Curses", up:true, a:"Passive", sp:0, d:"Always", t:"With preparation your curses can harm Angels, reach a target's close relatives through a physical medium, and strike anything you see through mirror eyes or projections."},
+ {n:"Regional Mirrors", up:true, a:"Action", sp:8, d:"1 hour", t:"Project yourself across a region (projections up to Sequence 4). Pull people, houses or streets into the Mirror World (lower Sequences don't notice), and watch and control every mirror within 10 miles."},
+ {n:"Plague", up:true, a:"Action", sp:6, d:"1 hour", t:"Your plagues reach 6 miles, and you can ease an illness as an Action. You choose when to return from a Mirror Substitute."},
+ {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:8, d:"1 minute", t:"Your Gorgon's serpent hair petrifies what it sees: each creature that sees you makes a Constitution save once per form or is petrified. When it ends, make a DC 12 Mind save or lose 1d10 Sanity."},
+ {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
+],
+2: [
+ {n:"Dreaded Name", a:"Passive", sp:0, d:"Always", t:"Creatures that hear your name make a Mind save or are frightened of you."},
+ {n:"Catastrophe", a:"Action", sp:10, d:"1 minute", t:"Command a disaster over a 1-mile area: blizzard, hurricane, flood, earthquake, meteor, building collapse or stampede. Creatures take 12d10 damage (save for half)."},
+ {n:"Collapse from Within", a:"Action", sp:10, d:"Instant", t:"Destabilize a creature's body or powers (Magic save): 12d10 force damage and its powers fail until its next turn. A Beyonder below half its Sanity loses control on the spot."},
+ {n:"Mirror Collapse", a:"Reaction", sp:10, d:"Instant", t:"Collapse the nearby Mirror World to block an enemy's escape, or to swallow you away from an attack."},
+ {n:"Curse of Destiny", a:"Ritual (10 min)", sp:10, d:"1 week", t:"Curse an object or a sentence. Whoever touches or hears it suffers one disaster each day (4d10 damage or a setback chosen by the GM)."},
+ {n:"Plague", up:true, a:"Passive", sp:0, d:"Always", t:"Your diseases can infect even complete Mythical Creatures."},
+ {n:"Five Mirror Persons", up:true, a:"Passive", sp:0, d:"Always", t:"You keep 5 Mirror Persons, and only a few rare powers can stop you reviving through them."},
+ {n:"Feather Fall", up:true, a:"Passive", sp:0, d:"Always", t:"You take no damage from falls of up to 300 ft."},
+ {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete Gorgon (no Sanity cost) and summon a forest of venomous black snakes over 300 ft: 6d10 poison damage each round. You can survive a god descending for 1d2 minutes."}
+],
+1: [
+ {n:"Apocalypse", a:"Action", sp:15, d:"1 minute", t:"Bring an end to an area up to a city: 15d10 damage each round, and fate collapses so no rerolls or luck powers work inside."},
+ {n:"National Disaster", a:"Ritual (1 hour)", sp:15, d:"Varies", t:"Trigger a disaster across a whole nation."},
+ {n:"Inner Collapse", a:"Action", sp:15, d:"Instant", t:"A corrupted Beyonder's inner conflict explodes, and it loses control."},
+ {n:"Mirror Swap", a:"Action", sp:15, d:"Instant", t:"Swap reality with its reflection, repositioning everything in a 1-mile area."},
+ {n:"Mirror Entities", a:"Action", sp:15, d:"1 hour", t:"Bring mirror entities into reality under your control, even ones as strong as a King of Angels."},
+ {n:"Supreme Pleasure", a:"Passive", sp:0, d:"Always", t:"Creatures below Sequence 1 can't resist your charm (no save). When it ends, they're incapacitated by emptiness for one round."},
+ {n:"Lord of Disease", a:"Action", sp:15, d:"Varies", t:"Cause any disease, mystical or natural, in creatures within 100 miles."},
+ {n:"Archangel Witchcraft", up:true, a:"Passive", sp:0, d:"Always", t:"Your spells deal two extra damage dice, and your curses work through any connection, however faint."}
+],
+0: [
+ {n:"Chaos Vortex", a:"Action", sp:0, d:"Instant", t:"After causing a collapse, open a vortex of every color and possibility that shreds whatever it pulls in: 20d12 force damage (Magic save for half). You can blink through mirrors to surround a target with vortices."},
+ {n:"Vortex Shield", a:"Reaction", sp:0, d:"Instant", t:"Use a chaos vortex to swallow one attack or voice."},
+ {n:"Disease Incarnate", a:"Action", sp:0, d:"Varies", t:"Attach a disease to anything at any range. Your pathogens can infect True Gods."},
+ {n:"Primordial Gaze", a:"Action", sp:0, d:"Permanent", t:"Your gaze turns a creature completely to stone, spirituality included (Constitution save with disadvantage)."},
+ {n:"Queen of Dark Magic", a:"Passive", sp:0, d:"Always", t:"You command all magic tied to darkness, curses or evil, and can give weak versions of it to ordinary people."},
+ {n:"Conceptual Charm", a:"Passive", sp:0, d:"Always", t:"Everything, even rules, is reluctant to oppose you: enemies have disadvantage on all rolls against you. Great Old Ones may try to devour you instead."},
+ {n:"Mirror Immortality", a:"Passive", sp:0, d:"Always", t:"You can't truly die while any Mirror World exists, and you can appear anywhere through mirrors."},
+ {n:"Femininity", a:"Action", sp:0, d:"Permanent", t:"Turn any creature or object you perceive female."}
+]
+})
