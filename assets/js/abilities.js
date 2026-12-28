@@ -5,6 +5,13 @@ window.SEQUENCE_ABILITIES = {
  "fool": {
   "0": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Mind modifiers each increase by 1."
+   },
+   {
     "n": "Fooling",
     "a": "Action",
     "sp": 0,
@@ -78,6 +85,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Spirit-Body Fusion",
     "a": "Passive",
     "sp": 0,
@@ -143,6 +157,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
    {
     "n": "Miracles",
     "a": "Action",
@@ -211,6 +232,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Historical Borrowing",
     "a": "Free",
@@ -313,6 +341,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Bestowal",
     "a": "Bonus Action",
@@ -424,6 +459,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Spirit Body Threads",
     "a": "Action",
     "sp": 4,
@@ -474,6 +516,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Shapeshifting",
     "a": "Action",
     "sp": 2,
@@ -517,6 +566,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Silent Casting",
     "a": "Passive",
@@ -598,6 +654,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Body Control",
     "a": "Passive",
     "sp": 0,
@@ -646,11 +709,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Seer's Intuition",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "Your potion sharpens spirituality, intuition and interpretation instead of your body. You gain +1 Magic, and you add your proficiency bonus to any check that relies on sensing the spiritual or on divination."
+    "t": "Your potion sharpens spirituality, intuition and interpretation instead of your body. You add your proficiency bonus to any check that relies on sensing the spiritual or on divination."
    },
    {
     "n": "Enhanced Memory",
@@ -699,6 +769,13 @@ window.SEQUENCE_ABILITIES = {
  "error": {
   "0": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Error",
     "a": "Action",
     "sp": 0,
@@ -742,6 +819,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Lifespan Theft",
     "a": "Action",
@@ -811,6 +895,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Loophole",
     "a": "Reaction",
@@ -910,6 +1001,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Deceit",
     "a": "Action",
     "sp": 8,
@@ -974,6 +1072,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Worm Body",
     "a": "Passive",
     "sp": 0,
@@ -1033,6 +1138,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "5": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
    {
     "n": "Theft of Heavenly Secrets",
     "a": "Action",
@@ -1101,11 +1213,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Thief's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength or +1 Dexterity (your choice), and advantage on saves against mental corruption."
+    "t": "You have advantage on saves against mental corruption."
    },
    {
     "n": "Power Theft",
@@ -1133,6 +1252,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Decryption",
     "a": "Action",
     "sp": 2,
@@ -1155,6 +1281,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "8": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Swindler's Charm",
     "a": "Passive",
@@ -1210,11 +1343,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Mind modifiers each increase by 1."
+   },
+   {
     "n": "Quick Hands",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Dexterity, proficiency with daggers and short swords (they deal +1 damage in your hands), and advantage on sleight-of-hand checks."
+    "t": "You gain proficiency with daggers and short swords (they deal +1 damage in your hands), and advantage on sleight-of-hand checks."
    },
    {
     "n": "Treasure Sense",
@@ -1234,6 +1374,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "door": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
    {
     "n": "Door",
     "a": "Action",
@@ -1285,6 +1432,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Space Fragmentation",
     "a": "Action",
@@ -1350,6 +1504,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
    {
     "n": "Symbolization",
     "a": "Action",
@@ -1427,6 +1588,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Wandering",
     "a": "Passive",
     "sp": 0,
@@ -1484,6 +1652,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Social modifiers each increase by 1."
+   },
    {
     "n": "Space Concealment",
     "a": "Action",
@@ -1572,6 +1747,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Traveler's Door",
     "a": "Action",
     "sp": 4,
@@ -1618,6 +1800,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Record",
     "a": "Reaction",
     "sp": 3,
@@ -1641,11 +1830,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 2."
+   },
+   {
     "n": "Spiritual Intuition",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Magic. You can't be surprised. Once per day you can ask the GM one yes-or-no question and get a straight answer."
+    "t": "You can't be surprised. Once per day you can ask the GM one yes-or-no question and get a straight answer."
    },
    {
     "n": "Crystal Ball Memory",
@@ -1688,6 +1884,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "8": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
    {
     "n": "Flash",
     "a": "Action",
@@ -1768,6 +1971,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Door Opening",
     "a": "Action",
     "sp": 1,
@@ -1806,6 +2016,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "visionary": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
    {
     "n": "Envisioning",
     "up": true,
@@ -1854,6 +2071,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Dream of Reality",
     "a": "Passive",
     "sp": 0,
@@ -1890,6 +2114,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Discernment",
     "a": "Action",
@@ -1959,6 +2190,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Dream Weaving",
     "a": "Action",
@@ -2041,11 +2279,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Social modifiers each increase by 1."
+   },
+   {
     "n": "Demigod Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength and +10 ft speed."
+    "t": "You gain +10 ft speed."
    },
    {
     "n": "Dragon Scales",
@@ -2127,6 +2372,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Dream Alteration",
     "a": "Action",
     "sp": 4,
@@ -2159,11 +2411,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Emotional Mastery",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You can't be frightened by Low or Mid Sequences, and you gain +1 Strength and +1 Dexterity."
+    "t": "You can't be frightened by Low or Mid Sequences."
    },
    {
     "n": "Dragon Scales",
@@ -2196,11 +2455,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength or +1 Dexterity (your choice) and darkvision out to 60 ft. You can smell a creature's true emotion within 10 ft."
+    "t": "You gain darkvision out to 60 ft. You can smell a creature's true emotion within 10 ft."
    },
    {
     "n": "Frenzy",
@@ -2247,6 +2513,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Mind Reading",
     "a": "Action",
     "sp": 1,
@@ -2266,11 +2539,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Sharp Mind",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Mind and advantage on Mind checks to notice details, deduce and remember. You can spot small movements from across a room."
+    "t": "You have advantage on Mind checks to notice details, deduce and remember. You can spot small movements from across a room."
    },
    {
     "n": "Body Language Reading",
@@ -2290,6 +2570,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "sun": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Inextinguishable Light",
     "a": "Passive",
@@ -2335,6 +2622,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Sustained by Faith",
     "a": "Passive",
     "sp": 0,
@@ -2378,6 +2672,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Lord of Light",
     "a": "Passive",
@@ -2438,6 +2739,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Code of Justice",
     "a": "Passive",
@@ -2511,11 +2819,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Sun Warrior",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Constitution and +10 ft speed, and you can't be surprised."
+    "t": "You gain +10 ft speed, and you can't be surprised."
    },
    {
     "n": "Purification",
@@ -2614,6 +2929,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Light of Holiness",
     "a": "Action",
     "sp": 4,
@@ -2647,11 +2969,11 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
     "a": "Passive",
     "sp": 0,
-    "d": "Always",
-    "t": "You gain +1 Strength or +1 Constitution (your choice)."
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
    },
    {
     "n": "Authentication",
@@ -2684,11 +3006,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Hardy Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Constitution and advantage on saves against disease, poison and extreme heat or cold."
+    "t": "You have advantage on saves against disease, poison and extreme heat or cold."
    },
    {
     "n": "Sun Halo",
@@ -2752,6 +3081,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Sunshine",
     "a": "Action",
     "sp": 1,
@@ -2803,11 +3139,11 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
     "a": "Passive",
     "sp": 0,
-    "d": "Always",
-    "t": "You gain +1 Constitution or +1 Strength (your choice)."
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
    },
    {
     "n": "Singing",
@@ -2820,6 +3156,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "tyrant": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Matter to Energy",
     "a": "Action",
@@ -2864,6 +3207,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Incarnation of Light",
     "a": "Bonus Action",
@@ -2927,6 +3277,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
    {
     "n": "Sound of Horror",
     "a": "Action",
@@ -3010,6 +3367,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Wrath of the Sea",
     "a": "Action",
@@ -3129,6 +3493,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Deep Senses",
     "a": "Passive",
     "sp": 0,
@@ -3234,6 +3605,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Ocean Master",
     "a": "Passive",
     "sp": 0,
@@ -3327,6 +3705,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Gale",
     "a": "Action",
     "sp": 3,
@@ -3385,6 +3770,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Sea's Favor",
     "a": "Passive",
     "sp": 0,
@@ -3429,11 +3821,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Constitution, and your unarmed strikes deal 1d10 + Strength bludgeoning damage."
+    "t": "Your unarmed strikes deal 1d10 + Strength bludgeoning damage."
    },
    {
     "n": "Wrath",
@@ -3453,6 +3852,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
+   {
     "n": "Aquatic Affinity",
     "a": "Passive",
     "sp": 0,
@@ -3471,12 +3877,19 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity, never fall prone from unsteady ground such as a rolling deck or a quake, and have advantage on saves against fear."
+    "t": "You never fall prone from unsteady ground such as a rolling deck or a quake, and have advantage on saves against fear."
    }
   ]
  },
  "whitetower": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Mind modifiers each increase by 1."
+   },
    {
     "n": "Omniscience",
     "up": true,
@@ -3531,6 +3944,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Omniscience",
     "a": "Action",
     "sp": 15,
@@ -3556,6 +3976,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Wisdom",
     "a": "Passive",
@@ -3597,6 +4024,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Principles",
     "a": "Passive",
@@ -3644,11 +4078,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Demigod Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Dexterity, +2 AC and +10 ft speed."
+    "t": "You gain +2 AC and +10 ft speed."
    },
    {
     "n": "Prophecy",
@@ -3713,6 +4154,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "5": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Mystic Arts",
     "a": "Passive",
@@ -3791,6 +4239,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Analysis",
     "a": "Action",
     "sp": 3,
@@ -3814,6 +4269,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Master Deduction",
     "a": "Action",
     "sp": 2,
@@ -3835,7 +4297,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain proficiency with all simple and martial weapons and +1 Dexterity. Your body stays weaker than true fighting pathways."
+    "t": "You gain proficiency with all simple and martial weapons. Your body stays weaker than true fighting pathways."
    },
    {
     "n": "Reconstruction",
@@ -3846,6 +4308,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "8": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Ratiocination",
     "a": "Passive",
@@ -3866,11 +4335,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Sharp Mind",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Mind and advantage on Mind checks to remember or learn information. You also crave knowledge."
+    "t": "You have advantage on Mind checks to remember or learn information. You also crave knowledge."
    },
    {
     "n": "Speed Reading",
@@ -3890,6 +4366,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "hangedman": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Sin-Bearing",
     "a": "Reaction",
@@ -3943,6 +4426,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Shadow Ruler",
     "a": "Passive",
     "sp": 0,
@@ -3994,6 +4484,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "2": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Profane Language",
     "a": "Reaction",
     "sp": 10,
@@ -4041,6 +4538,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
    {
     "n": "Shadow Substitute",
     "a": "Reaction",
@@ -4107,6 +4611,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Cull of Spiritual Flesh",
     "a": "Bonus Action",
     "sp": 6,
@@ -4118,7 +4629,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Bonus Action",
     "sp": 6,
     "d": "1 minute",
-    "t": "Grow to Large size in cold black armor with red eyes: +4 AC and +2 Strength."
+    "t": "Grow to Large size in cold black armor with red eyes: +4 AC and +4 Strength."
    },
    {
     "n": "Shatter Armor",
@@ -4180,6 +4691,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Grazing",
     "a": "Action",
     "sp": 4,
@@ -4216,6 +4734,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "6": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Flesh and Blood Magic",
     "a": "Passive",
@@ -4282,6 +4807,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Shadow Lurking",
     "a": "Action",
     "sp": 2,
@@ -4335,6 +4867,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Listen",
     "a": "Passive",
     "sp": 0,
@@ -4350,6 +4889,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "High Spirituality",
     "a": "Passive",
@@ -4382,6 +4928,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "darkness": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Total Concealment",
     "a": "Action",
@@ -4434,11 +4987,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Knight's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +4 Strength, +4 Dexterity, +4 Constitution, +4 AC and +20 ft speed."
+    "t": "You gain +4 AC and +20 ft speed."
    },
    {
     "n": "Misfortune Curse",
@@ -4483,6 +5043,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
    {
     "n": "Concealment",
     "a": "Action",
@@ -4563,6 +5130,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Bone Sword",
     "a": "Bonus Action",
     "sp": 8,
@@ -4628,6 +5202,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Constitution modifiers each increase by 1."
+   },
    {
     "n": "Bloodline Power",
     "a": "Passive",
@@ -4724,6 +5305,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Spirit Teeth",
     "a": "Passive",
     "sp": 0,
@@ -4784,6 +5372,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Spirit Sight",
     "up": true,
     "a": "Passive",
@@ -4835,6 +5430,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Silent Poems",
     "a": "Passive",
@@ -4894,6 +5496,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
+   {
     "n": "Midnight Poems",
     "a": "Passive",
     "sp": 0,
@@ -4933,7 +5542,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity, proficiency with firearms and Athletics,, and you climb at full speed."
+    "t": "You gain proficiency with firearms and Athletics, and you climb at full speed."
    },
    {
     "n": "Nocturnality",
@@ -4941,11 +5550,18 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "At night or in darkness, you also gain +1 Strength and +1 damage on melee hits.",
+    "t": "At night or in darkness, you also deal +1 damage on melee hits.",
     "f": 9
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
    {
     "n": "Spirit Vision",
     "a": "Bonus Action",
@@ -4986,6 +5602,13 @@ window.SEQUENCE_ABILITIES = {
  "death": {
   "0": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Conceptual Death",
     "a": "Action",
     "sp": 0,
@@ -5022,6 +5645,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Pale World",
     "a": "Action",
@@ -5066,6 +5696,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Absolute Death",
     "a": "Action",
@@ -5137,6 +5774,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "The Dead Can't Die",
     "a": "Passive",
     "sp": 0,
@@ -5205,6 +5849,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Undying",
     "a": "Passive",
@@ -5291,11 +5942,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Dexterity and +10 ft speed. Once per turn you can move 30 ft as part of an attack. You sense creatures moving through the Spirit World within 1 mile."
+    "t": "You gain +10 ft speed. Once per turn you can move 30 ft as part of an attack. You sense creatures moving through the Spirit World within 1 mile."
    },
    {
     "n": "Door to the Underworld",
@@ -5336,6 +5994,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "6": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Language of the Dead",
     "a": "Action",
@@ -5419,6 +6084,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Spirit Sense",
     "a": "Passive",
     "sp": 0,
@@ -5486,11 +6158,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
+    "n": "Lasting Spirit Vision",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength or +1 Dexterity (your choice), and your Spirit Vision lasts 1 hour."
+    "t": "Your Spirit Vision lasts 1 hour."
    },
    {
     "n": "Spirit Communication",
@@ -5515,6 +6194,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Corpse-Hardened Body",
     "a": "Passive",
@@ -5547,6 +6233,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "twilightgiant": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
    {
     "n": "Twilight",
     "a": "Passive",
@@ -5600,6 +6293,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Proxy",
     "a": "Free",
     "sp": 0,
@@ -5641,6 +6341,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Twilight Strikes",
     "a": "Passive",
@@ -5685,7 +6392,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Bonus Action",
     "sp": 10,
     "d": "1 minute",
-    "t": "Grow to Gargantuan size: +4 Strength and 30-ft reach. Your damage counts as radiant or necrotic, whichever hurts the target more."
+    "t": "Grow to Gargantuan size: +6 Strength and 30-ft reach. Your damage counts as radiant or necrotic, whichever hurts the target more."
    },
    {
     "n": "Mythical Creature Form",
@@ -5698,6 +6405,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Mercury Liquefaction",
     "a": "Bonus Action",
@@ -5783,11 +6497,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
+   {
     "n": "Body and Mind",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Dexterity, +2 Mind and +20 ft speed, and you can't be surprised."
+    "t": "You gain +20 ft speed, and you can't be surprised."
    },
    {
     "n": "Eye of Demon Hunting",
@@ -5853,12 +6574,19 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Strength of Giants",
     "up": true,
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength and +2 Constitution, and resist bludgeoning, piercing and slashing damage from non-magical weapons, rifles included.",
+    "t": "You resist bludgeoning, piercing and slashing damage from non-magical weapons, rifles included.",
     "f": 6
    },
    {
@@ -5896,11 +6624,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Strength of Giants",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength and +5 ft speed, and count as Large for carrying and pushing. If you move at least 20 ft straight toward a creature before hitting it, the hit deals an extra 2d6 damage."
+    "t": "You gain +5 ft speed and count as Large for carrying and pushing. If you move at least 20 ft straight toward a creature before hitting it, the hit deals an extra 2d6 damage."
    },
    {
     "n": "Giant Growth",
@@ -5950,11 +6685,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
+    "n": "Extra Attack",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Constitution, and you make two attacks when you take the Attack action."
+    "t": "You make two attacks when you take the Attack action."
    },
    {
     "n": "Weapon Mastery",
@@ -5965,6 +6707,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "8": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Supernatural Resistance",
     "a": "Passive",
@@ -5989,11 +6738,11 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
     "a": "Passive",
     "sp": 0,
-    "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity."
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
    },
    {
     "n": "Combat Mastery",
@@ -6006,6 +6755,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "demoness": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
    {
     "n": "Chaos Vortex",
     "a": "Action",
@@ -6065,6 +6821,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Apocalypse",
     "a": "Action",
     "sp": 15,
@@ -6122,6 +6885,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
    {
     "n": "Dreaded Name",
     "a": "Passive",
@@ -6196,6 +6966,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Mirror Self",
     "a": "Passive",
@@ -6299,6 +7076,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Plague",
     "a": "Action",
     "sp": 6,
@@ -6386,6 +7170,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "5": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Living Hair",
     "a": "Passive",
@@ -6477,6 +7268,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "6": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Binding Threads",
     "a": "Action",
@@ -6579,6 +7377,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Becoming a Witch",
     "a": "Passive",
     "sp": 0,
@@ -6590,7 +7395,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You grow more beautiful and alluring: +1 Social and advantage on Social checks to charm or persuade."
+    "t": "You grow more beautiful and alluring, with advantage on Social checks to charm or persuade."
    },
    {
     "n": "Black Flame Weapon",
@@ -6707,11 +7512,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Constitution and +5 ft speed."
+    "t": "You gain +5 ft speed."
    },
    {
     "n": "Instigation",
@@ -6737,11 +7549,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Assassin's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Dexterity and +10 ft speed."
+    "t": "You gain +10 ft speed."
    },
    {
     "n": "Body Control",
@@ -6791,6 +7610,13 @@ window.SEQUENCE_ABILITIES = {
  "redpriest": {
   "0": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Lord of War",
     "a": "Passive",
     "sp": 0,
@@ -6834,6 +7660,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Conquest",
     "a": "Action",
@@ -6924,6 +7757,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "2": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Weather Control",
     "a": "Action",
     "sp": 10,
@@ -6949,7 +7789,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength and +2 Social, and your followers are fiercely loyal (advantage on morale checks)."
+    "t": "Your followers are fiercely loyal (advantage on morale checks)."
    },
    {
     "n": "Giant Stature",
@@ -7065,6 +7905,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "War Song",
     "a": "Bonus Action",
     "sp": 8,
@@ -7132,6 +7979,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Becoming Male",
     "a": "Passive",
     "sp": 0,
@@ -7143,7 +7997,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You can't be frightened, have advantage on saves against mental attacks, and gain +2 Strength and +2 Constitution."
+    "t": "You can't be frightened and have advantage on saves against mental attacks."
    },
    {
     "n": "Weaponizing",
@@ -7240,6 +8094,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Weakness Investigation",
     "a": "Bonus Action",
     "sp": 4,
@@ -7280,11 +8141,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Sharp Mind",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Mind and +1 Strength, and advantage on Social checks to come up with a convincing excuse."
+    "t": "You have advantage on Social checks to come up with a convincing excuse."
    },
    {
     "n": "Incitement",
@@ -7343,6 +8211,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Discreet Spirit Vision",
     "up": true,
@@ -7433,11 +8308,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +5 ft speed."
+    "t": "You gain +5 ft speed."
    },
    {
     "n": "Quick Spirit Vision",
@@ -7463,11 +8345,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Hunter's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "The strength of a bear and the agility of a cat: +1 Strength and +1 Dexterity, and your unarmed strikes deal 1d6 + Strength damage. When you spend hit dice on a short rest, regain 1 extra HP per die."
+    "t": "Your unarmed strikes deal 1d6 + Strength damage. When you spend hit dice on a short rest, regain 1 extra HP per die."
    },
    {
     "n": "Heightened Senses",
@@ -7501,6 +8390,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "hermit": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
    {
     "n": "Digital World",
     "a": "Action",
@@ -7552,6 +8448,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Knowledge Emperor",
     "a": "Passive",
@@ -7624,6 +8527,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
    {
     "n": "Informatization",
     "a": "Bonus Action",
@@ -7717,6 +8627,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Mystery Prying",
     "a": "Action",
     "sp": 8,
@@ -7781,6 +8698,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Mind modifiers each increase by 1."
+   },
    {
     "n": "Mystical Re-enactment",
     "a": "Passive",
@@ -7940,6 +8864,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Starlight Cage",
     "a": "Action",
     "sp": 4,
@@ -8028,6 +8959,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Scroll Making",
     "a": "Ritual (10 min)",
     "sp": 2,
@@ -8099,6 +9037,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Spellcasting",
     "a": "Passive",
@@ -8207,11 +9152,11 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
     "a": "Passive",
     "sp": 0,
-    "d": "Always",
-    "t": "You gain +1 Constitution or +1 Dexterity (your choice)."
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
    },
    {
     "n": "Combat Prying",
@@ -8222,6 +9167,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Eyes of Mystery Prying",
     "a": "Passive",
@@ -8241,7 +9193,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Magic, and you know the basics of magic, witchcraft, astrology, cards, pendulums, scrying and rituals."
+    "t": "You know the basics of magic, witchcraft, astrology, cards, pendulums, scrying and rituals."
    },
    {
     "n": "Spirit Contract",
@@ -8275,6 +9227,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "paragon": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Mind modifiers each increase by 1."
+   },
    {
     "n": "Reality Knowledge",
     "a": "Action",
@@ -8348,6 +9307,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Weight of Civilization",
     "a": "Action",
     "sp": 15,
@@ -8416,6 +9382,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "2": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Manufacturing",
     "a": "Action",
     "sp": 10,
@@ -8476,6 +9449,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Knowledge Spirit",
     "a": "Action",
@@ -8557,6 +9537,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Alchemy",
     "a": "Ritual (1 day)",
     "sp": 6,
@@ -8606,6 +9593,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "5": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Solar Storm",
     "a": "Action",
@@ -8658,6 +9652,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Sealed Artifact Crafting",
     "a": "Ritual (1 week)",
     "sp": 3,
@@ -8695,6 +9696,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Appraisal",
     "a": "Action",
     "sp": 2,
@@ -8704,11 +9712,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Field Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Constitution and advantage on saves against heat, cold, disease and exhaustion."
+    "t": "You have advantage on saves against heat, cold, disease and exhaustion."
    },
    {
     "n": "Simple Rituals",
@@ -8727,11 +9742,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 2."
+   },
+   {
     "n": "Knowledge",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Mind and proficiency in mechanics, chemistry and engineering checks, and a rough grasp of mysticism. To ordinary people you seem to know everything."
+    "t": "You gain proficiency in mechanics, chemistry and engineering checks, and a rough grasp of mysticism. To ordinary people you seem to know everything."
    },
    {
     "n": "Chemistry",
@@ -8751,6 +9773,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "wheeloffortune": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Lord of Fate",
     "a": "Passive",
@@ -8795,6 +9824,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
    {
     "n": "Cycle of Fate",
     "a": "Action",
@@ -8856,6 +9892,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "2": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Dream Revelation",
     "a": "Action",
     "sp": 10,
@@ -8908,6 +9951,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
    {
     "n": "Fate Keeper",
     "a": "Reaction",
@@ -8965,11 +10015,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Mercury Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "Your body flows like mercury: +2 Dexterity and +2 Constitution, resistance to bludgeoning, piercing and slashing damage, and divination and prophecy can't target you."
+    "t": "Your body flows like mercury: you resist bludgeoning, piercing and slashing damage, and divination and prophecy can't target you."
    },
    {
     "n": "Misfortune Field",
@@ -9029,6 +10086,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Foresight",
     "a": "Passive",
     "sp": 0,
@@ -9072,6 +10136,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "High Spirituality",
     "a": "Passive",
     "sp": 0,
@@ -9102,6 +10173,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Luck Points",
     "a": "Passive",
     "sp": 0,
@@ -9111,11 +10189,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
+    "n": "Weapons Training",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity, and proficiency with firearms and simple weapons."
+    "t": "You gain proficiency with firearms and simple weapons."
    },
    {
     "n": "Calculation",
@@ -9151,11 +10236,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Spiritual Perception",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Magic. You see and hear spiritual things others can't, even beyond Spirit Vision, and can't be surprised. Once per session the GM may give you a brief vision of the future."
+    "t": "You see and hear spiritual things others can't, even beyond Spirit Vision, and can't be surprised. Once per session the GM may give you a brief vision of the future."
    },
    {
     "n": "Trance",
@@ -9175,6 +10267,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "mother": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Mother",
     "a": "Action",
@@ -9227,6 +10326,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Child of Nature",
     "a": "Action",
     "sp": 15,
@@ -9263,6 +10369,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Becoming Female",
     "a": "Passive",
@@ -9354,6 +10467,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Return to the Soil",
     "a": "Passive",
     "sp": 0,
@@ -9424,6 +10544,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Mutation",
     "a": "Passive",
@@ -9498,6 +10625,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Nourished by Earth",
     "a": "Passive",
     "sp": 0,
@@ -9558,7 +10692,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Bonus Action",
     "sp": 4,
     "d": "10 minutes",
-    "t": "Become a giant bear: Large size, +4 Strength, 30 temporary HP, and two claw attacks (2d6 each)."
+    "t": "Become a giant bear: Large size, +2 Strength, 30 temporary HP, and two claw attacks (2d6 each)."
    },
    {
     "n": "Borrowed Shape",
@@ -9590,6 +10724,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Cross-breeding",
     "a": "Ritual (1 day)",
     "sp": 3,
@@ -9615,6 +10756,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Seed Catalyzation",
     "a": "Action",
@@ -9670,6 +10818,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Medical Spirit Vision",
     "a": "Bonus Action",
     "sp": 1,
@@ -9721,11 +10876,11 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
     "a": "Passive",
     "sp": 0,
-    "d": "Always",
-    "t": "You gain +1 Strength and +1 Constitution."
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
    },
    {
     "n": "Farming Proficiency",
@@ -9745,6 +10900,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "moon": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Social modifiers each increase by 1."
+   },
    {
     "n": "Moon Phases",
     "a": "Action",
@@ -9782,6 +10944,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Becoming Female",
     "a": "Passive",
@@ -9829,6 +10998,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
    {
     "n": "Life",
     "a": "Action",
@@ -9900,6 +11076,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Door of Summoning",
     "a": "Action",
     "sp": 8,
@@ -9959,11 +11142,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Demigod Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Constitution and +20 ft speed. You sense creatures within 300 ft by their spirituality, regrow lost eyes and limbs in a minute, and live about 1,000 years. A critical hit to your heart deals double damage."
+    "t": "You gain +20 ft speed. You sense creatures within 300 ft by their spirituality, regrow lost eyes and limbs in a minute, and live about 1,000 years. A critical hit to your heart deals double damage."
    },
    {
     "n": "Nature Interaction",
@@ -10041,6 +11231,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Afterimages",
     "a": "Passive",
     "sp": 0,
@@ -10098,11 +11295,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Heightened Senses",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Dexterity and +10 ft speed. You hear heartbeats, so you know when a creature within 30 ft lies, and you can track by scent. Overwhelming smells force a Constitution save or you have disadvantage on Mind checks."
+    "t": "You gain +10 ft speed. You hear heartbeats, so you know when a creature within 30 ft lies, and you can track by scent. Overwhelming smells force a Constitution save or you have disadvantage on Mind checks."
    },
    {
     "n": "Spiritual Materials",
@@ -10171,11 +11375,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Vampire Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Dexterity and +2 Social, darkvision out to 120 ft, and regain 1d6 HP at the start of each turn (not in sunlight). You live about 300 years and must drink blood each week. In sunlight you have disadvantage on attacks and checks, and radiant damage and purification deal double damage to you."
+    "t": "You gain darkvision out to 120 ft and regain 1d6 HP at the start of each turn (not in sunlight). You live about 300 years and must drink blood each week. In sunlight you have disadvantage on attacks and checks, and radiant damage and purification deal double damage to you."
    },
    {
     "n": "Wings of Darkness",
@@ -10236,11 +11447,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
-    "n": "Physical Enhancement",
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
+    "n": "Beast Instinct",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity, and beasts have disadvantage on attacks against you."
+    "t": "Beasts have disadvantage on attacks against you."
    },
    {
     "n": "Animal Senses",
@@ -10265,6 +11483,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Magic modifiers each increase by 1."
+   },
    {
     "n": "Poison Resistance",
     "a": "Passive",
@@ -10307,6 +11532,13 @@ window.SEQUENCE_ABILITIES = {
  "abyss": {
   "0": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Authorities of the Abyss",
     "a": "Action",
     "sp": 0,
@@ -10336,6 +11568,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Summon Filth",
     "a": "Action",
@@ -10382,6 +11621,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Malice",
     "a": "Passive",
@@ -10437,6 +11683,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
+   {
     "n": "Corrupting Word",
     "a": "Action",
     "sp": 8,
@@ -10476,11 +11729,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Demon",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Dexterity, +2 Mind, +2 AC and +20 ft speed. Your spells deal one extra die."
+    "t": "You gain +2 AC and +20 ft speed. Your spells deal one extra die."
    },
    {
     "n": "Mental Erosion",
@@ -10602,6 +11862,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Desire Apostle Trait",
     "a": "Passive",
     "sp": 0,
@@ -10633,6 +11900,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Devil Bloodline",
     "a": "Passive",
     "sp": 0,
@@ -10644,7 +11918,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Dexterity, +2 AC and +10 ft speed. You're immune to poison and fear, resist fire, and have advantage on saves against curses."
+    "t": "You gain +2 AC and +10 ft speed. You're immune to poison and fear, resist fire, and have advantage on saves against curses."
    },
    {
     "n": "Danger Premonition",
@@ -10720,12 +11994,19 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Relentless",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
     "u": "1/long rest",
-    "t": "You gain +1 Mind. When you drop to 0 HP, you can keep fighting for one more round before falling unconscious."
+    "t": "When you drop to 0 HP, you can keep fighting for one more round before falling unconscious."
    },
    {
     "n": "Devil Worship",
@@ -10771,11 +12052,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Cold Calm",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Constitution, can't be frightened, and have advantage on saves against charm and emotion effects."
+    "t": "You can't be frightened and have advantage on saves against charm and emotion effects."
    },
    {
     "n": "Demonic Attributes",
@@ -10808,11 +12096,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Criminal's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Constitution, and advantage on initiative. When you act on a dark impulse, you gain +1 to that attack."
+    "t": "You have advantage on initiative. When you act on a dark impulse, you gain +1 to that attack."
    },
    {
     "n": "Criminal Proficiency",
@@ -10825,6 +12120,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "chained": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Lord of Curses",
     "a": "Passive",
@@ -10862,6 +12164,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "1": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
    {
     "n": "Deviants",
     "a": "Action",
@@ -10932,6 +12241,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Magic modifiers each increase by 1."
+   },
    {
     "n": "Dwelling Place",
     "a": "Passive",
@@ -11012,6 +12328,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "3": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind modifier increases by 1."
+   },
+   {
     "n": "Silent Curse Brewing",
     "a": "Passive",
     "sp": 0,
@@ -11063,11 +12386,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Demigod Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength and +2 Constitution, resist all damage except radiant, and can block unwanted images and memories from surfacing in your mind."
+    "t": "You resist all damage except radiant, and can block unwanted images and memories from surfacing in your mind."
    },
    {
     "n": "Source of Curses",
@@ -11133,6 +12463,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "5": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Wraith Transformation",
     "a": "Bonus Action",
@@ -11233,6 +12570,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Zombie Transformation",
     "a": "Bonus Action",
     "sp": 3,
@@ -11244,7 +12588,7 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "While a zombie",
-    "t": "In zombie form you gain +4 Strength and +20 ft speed. When a hit drops a creature to 0 HP, you can make another attack."
+    "t": "In zombie form you gain +2 Strength and +20 ft speed. When a hit drops a creature to 0 HP, you can make another attack."
    },
    {
     "n": "Freezing Touch",
@@ -11319,11 +12663,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Dexterity modifier increases by 1."
+   },
+   {
     "n": "Werewolf Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, +2 Dexterity and +10 ft speed, regain 1d6 HP at the start of each turn, and resist fire."
+    "t": "You gain +10 ft speed, regain 1d6 HP at the start of each turn, and resist fire."
    },
    {
     "n": "Werewolf Transformation",
@@ -11378,6 +12729,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Bound Soul",
     "a": "Passive",
     "sp": 0,
@@ -11401,11 +12759,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Constitution modifiers each increase by 1."
+   },
+   {
     "n": "Prisoner's Body",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Constitution, and advantage on Mind checks to notice danger."
+    "t": "You have advantage on Mind checks to notice danger."
    },
    {
     "n": "Binding",
@@ -11425,6 +12790,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "blackemperor": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Social modifiers each increase by 1."
+   },
    {
     "n": "Autocrat",
     "a": "Passive",
@@ -11463,6 +12835,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Distortion and Definition",
     "a": "Reaction",
     "sp": 15,
@@ -11471,6 +12850,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
    {
     "n": "Entropy",
     "a": "Passive",
@@ -11518,6 +12904,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Superior",
     "a": "Passive",
@@ -11577,6 +12970,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "4": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Social modifiers each increase by 1."
+   },
    {
     "n": "Exploit",
     "a": "Action",
@@ -11653,6 +13053,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Disorder",
     "a": "Action",
     "sp": 4,
@@ -11700,11 +13107,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "6": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +2 Strength, and your unarmed strikes deal 2d6 + Strength damage and can damage buildings."
+    "t": "Your unarmed strikes deal 2d6 + Strength damage and can damage buildings."
    },
    {
     "n": "Distort Attack",
@@ -11736,6 +13150,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "7": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Bribe",
     "a": "Passive",
@@ -11774,11 +13195,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength modifier increases by 1."
+   },
+   {
     "n": "Physical Enhancement",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "What the law can't solve, force will. You gain +2 Strength and +1 Constitution, and your unarmed strikes deal 1d8 + Strength damage."
+    "t": "What the law can't solve, force will. Your unarmed strikes deal 1d8 + Strength damage."
    },
    {
     "n": "Mental Resistance",
@@ -11790,11 +13218,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "9": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Mind and Social modifiers each increase by 1."
+   },
+   {
     "n": "Eloquence",
     "a": "Action",
     "sp": 1,
     "d": "Instant",
-    "t": "Argue a point to a creature you're talking with (Mind save). On a failure, it accepts one reasonable conclusion you push, such as agreeing to a deal without haggling. You gain +1 Social, +1 Mind and advantage on Social checks to persuade or negotiate."
+    "t": "Argue a point to a creature you're talking with (Mind save). On a failure, it accepts one reasonable conclusion you push, such as agreeing to a deal without haggling. You also have advantage on Social checks to persuade or negotiate."
    },
    {
     "n": "Subtle Influence",
@@ -11814,6 +13249,13 @@ window.SEQUENCE_ABILITIES = {
  },
  "justiciar": {
   "0": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Social modifiers each increase by 1."
+   },
    {
     "n": "Lord of Order",
     "a": "Action",
@@ -11852,6 +13294,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "1": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Order Proxy",
     "a": "Action",
     "sp": 15,
@@ -11875,6 +13324,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "2": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution and Social modifiers each increase by 1."
+   },
    {
     "n": "Balance",
     "a": "Action",
@@ -11914,6 +13370,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "3": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
    {
     "n": "Disorder Sense",
     "a": "Passive",
@@ -12015,6 +13478,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "4": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social and Magic modifiers each increase by 1."
+   },
+   {
     "n": "Imperative",
     "a": "Action",
     "sp": 6,
@@ -12096,6 +13566,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "5": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Constitution modifier increases by 1."
+   },
+   {
     "n": "Self-Restraint",
     "a": "Passive",
     "sp": 0,
@@ -12147,6 +13624,13 @@ window.SEQUENCE_ABILITIES = {
    }
   ],
   "6": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Verdicts",
     "a": "Passive",
@@ -12215,6 +13699,13 @@ window.SEQUENCE_ABILITIES = {
   ],
   "7": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Magic modifier increases by 1."
+   },
+   {
     "n": "Illusory Torture Device",
     "a": "Action",
     "sp": 2,
@@ -12259,11 +13750,18 @@ window.SEQUENCE_ABILITIES = {
   ],
   "8": [
    {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Strength and Dexterity modifiers each increase by 1."
+   },
+   {
     "n": "Investigator's Senses",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Constitution. You can't be surprised, you know when you're being watched, and you sense evil, disorder or madness within 30 ft."
+    "t": "You can't be surprised, you know when you're being watched, and you sense evil, disorder or madness within 30 ft."
    },
    {
     "n": "Hunter's Sense",
@@ -12291,16 +13789,23 @@ window.SEQUENCE_ABILITIES = {
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You gain +1 Strength and +1 Dexterity, and +1 to hit with pistols, shotguns and other firearms."
+    "t": "You gain +1 to hit with pistols, shotguns and other firearms."
    }
   ],
   "9": [
+   {
+    "n": "Ability Increase",
+    "a": "Passive",
+    "sp": 0,
+    "d": "Permanent",
+    "t": "Your Social modifier increases by 1."
+   },
    {
     "n": "Order",
     "a": "Passive",
     "sp": 0,
     "d": "Always",
-    "t": "You uphold order by instinct. You're proficient with simple and martial weapons, gain +1 Constitution, and have advantage on initiative when protecting others or enforcing a rule."
+    "t": "You uphold order by instinct. You're proficient with simple and martial weapons and have advantage on initiative when protecting others or enforcing a rule."
    },
    {
     "n": "Authority",
