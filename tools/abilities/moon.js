@@ -1,5 +1,6 @@
 ({
 9: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind and Magic modifiers each increase by 1."},
  {n:"Poison Resistance", a:"Passive", sp:0, d:"Always", t:"You resist poison damage and have advantage on saves against poison."},
  {n:"Health Sight", a:"Bonus Action", sp:1, d:"10 minutes", t:"Spirit Vision shows a creature's overall health."},
  {n:"Healing Draught", a:"Ritual (10 min)", sp:0, d:"Until used", u:"Proficiency bonus/day", t:"Brew a remedy from herbs and animal parts: drinking it restores 2d4 + 2 HP and stops bleeding. You can also slow (not cure) a terminal illness."},
@@ -7,13 +8,15 @@
  {n:"Green Thumb", a:"Passive", sp:0, d:"Always", t:"You have advantage on checks to grow and cultivate plants."}
 ],
 8: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Strength and +1 Dexterity, and beasts have disadvantage on attacks against you."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength modifier increases by 1."},
+ {n:"Beast Instinct", a:"Passive", sp:0, d:"Always", t:"Beasts have disadvantage on attacks against you."},
  {n:"Animal Senses", a:"Action", sp:1, d:"1 hour", t:"Read an animal's thoughts, speak with it, or borrow its senses."},
  {n:"Predator's Glare", a:"Bonus Action", sp:0, d:"1 minute", t:"Frighten a beast that can see you (Mind save). On a failure it submits to you."},
  {n:"Taming", up:true, a:"Ritual (1 week)", sp:1, d:"Permanent", t:"Tame an unusual animal or Beyonder creature of Sequence 7 or lower as a loyal companion, or help an animal survive a potion and become a Beyonder creature."}
 ],
 7: [
- {n:"Vampire Body", a:"Passive", sp:0, d:"Always", t:"You gain +2 Dexterity and +2 Social, darkvision out to 120 ft, and regain 1d6 HP at the start of each turn (not in sunlight). You live about 300 years and must drink blood each week. In sunlight you have disadvantage on attacks and checks, and radiant damage and purification deal double damage to you."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
+ {n:"Vampire Body", a:"Passive", sp:0, d:"Always", t:"You gain darkvision out to 120 ft and regain 1d6 HP at the start of each turn (not in sunlight). You live about 300 years and must drink blood each week. In sunlight you have disadvantage on attacks and checks, and radiant damage and purification deal double damage to you."},
  {n:"Wings of Darkness", a:"Bonus Action", sp:2, d:"Until end of turn", t:"Huge illusory bat wings let you fly 40 ft this turn, and your speed increases by 20 ft."},
  {n:"Bat Swarm", a:"Action", sp:2, d:"1 minute", t:"Release a swarm of illusory bats into a 10-ft cube: creatures inside take 2d6 piercing damage each turn."},
  {n:"Black Gas", a:"Action", sp:2, d:"1 minute", t:"Release bat-shaped black gas that heavily obscures a 15-ft area."},
@@ -24,7 +27,8 @@
  {n:"Blood Servant", a:"Ritual (10 min)", sp:2, d:"Permanent", t:"Make a willing or helpless creature your Blood Servant: it gains +1 Constitution and immunity to disease (even terminal illness is cured), and it can never disobey you."}
 ],
 6: [
- {n:"Heightened Senses", a:"Passive", sp:0, d:"Always", t:"You gain +2 Dexterity and +10 ft speed. You hear heartbeats, so you know when a creature within 30 ft lies, and you can track by scent. Overwhelming smells force a Constitution save or you have disadvantage on Mind checks."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
+ {n:"Heightened Senses", a:"Passive", sp:0, d:"Always", t:"You gain +10 ft speed. You hear heartbeats, so you know when a creature within 30 ft lies, and you can track by scent. Overwhelming smells force a Constitution save or you have disadvantage on Mind checks."},
  {n:"Spiritual Materials", a:"Passive", sp:0, d:"Always", t:"You can identify any spiritual material, and your remedies can now cure terminal illness."},
  {n:"Potion Crafting", a:"Ritual (1 hour)", sp:0, d:"Until used", u:"3/long rest", t:"Brew one of the potions below. Drinking more than 2 in a single fight risks a clash between them (GM)."},
  {n:"Potion: Solar Water", a:"Action", sp:0, d:"Instant", t:"Thrown 30 ft: 4d6 radiant damage, doubled against undead and vampires."},
@@ -36,6 +40,7 @@
  {n:"Perfume: Animal Friend", a:"Action", sp:0, d:"1 hour", t:"Ordinary animals won't attack you."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Afterimages", a:"Passive", sp:0, d:"Always", t:"You gain +10 ft speed and regain 2d6 HP at the start of each turn. When you move at least 20 ft on your turn, attacks against you have disadvantage until your next turn."},
  {n:"Full Moon", a:"Action", sp:4, d:"1 minute", t:"Raise a full moon over 300 ft: enemies weak in spiritual matters have disadvantage on Magic saves, and death and spiritual powers deal one extra die. You're immune to its effects."},
  {n:"Moonless Dark", a:"Action", sp:4, d:"1 minute", t:"Remove the moonlight over 300 ft: spiritual experts lose their Spirit Vision and spiritual bonuses."},
@@ -45,7 +50,8 @@
  {n:"Darkness Spells", up:true, a:"Passive", sp:0, d:"Always", t:"Your darkness spells deal one extra die, and you have advantage on saves against nightmares."}
 ],
 4: [
- {n:"Demigod Body", a:"Passive", sp:0, d:"Always", t:"You gain +2 Strength, +2 Constitution and +20 ft speed. You sense creatures within 300 ft by their spirituality, regrow lost eyes and limbs in a minute, and live about 1,000 years. A critical hit to your heart deals double damage."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
+ {n:"Demigod Body", a:"Passive", sp:0, d:"Always", t:"You gain +20 ft speed. You sense creatures within 300 ft by their spirituality, regrow lost eyes and limbs in a minute, and live about 1,000 years. A critical hit to your heart deals double damage."},
  {n:"Nature Interaction", a:"Passive", sp:0, d:"Always", t:"Interacting with nature replaces all ritual materials and preparation: rituals take a single Action."},
  {n:"Spirituality Flood", a:"Action", sp:6, d:"1 hour", t:"Flood the area with spirituality: corpses within 300 ft rise as zombies under your control, and you have advantage on Mind checks."},
  {n:"Blood Moon Mark", a:"Ritual (10 min)", sp:6, d:"Instant", t:"A full Blood Moon glows on your forehead to power a great summoning."},
@@ -58,6 +64,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Release an incomplete form. You resist all damage, fly at 60 ft, and regain 4d8 HP each turn. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Door of Summoning", a:"Action", sp:8, d:"5 minutes", t:"Raise a misty, rune-covered door and call a Spirit World creature about as strong as you or a little stronger. Roll a d20: on a 1, it breaks the contract and turns on you. Negotiating a longer contract is possible. Summoning an illusion requires its full honorific name."},
  {n:"Channel Through the Door", a:"Action", sp:8, d:"Instant", t:"Use a summoned being's power directly through the open door."},
  {n:"Contract Summoning", a:"Ritual (1 hour)", sp:8, d:"Permanent", t:"Contract an Angel (or, with an altar and ceremony, a True Deity) to summon when needed. On a natural 1, something from the dark cosmos answers instead (GM)."},
@@ -67,6 +74,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Life", a:"Action", sp:10, d:"Instant", t:"Heal a living creature of anything: it regains all its HP and every condition ends."},
  {n:"Regrowth", a:"Passive", sp:0, d:"Always", t:"You can regrow your whole body from ashes or a single drop of blood."},
  {n:"Lifespan", a:"Action", sp:10, d:"Permanent", t:"Lengthen or shorten a creature's lifespan by 2d10 years, or give life to land the size of a city."},
@@ -78,6 +86,7 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete humanoid with a phantom moon on its back, red eyes and bat wings (no Sanity cost). You fly at 120 ft and resist all damage, and your summons gain +2 to all rolls."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Becoming Female", a:"Passive", sp:0, d:"Permanent", t:"You become female and stop aging."},
  {n:"Divine Beauty", a:"Passive", sp:0, d:"Always", t:"Lower-Sequence creatures that see you lose 2d10 Sanity and must succeed on a Mind save to attack you (with disadvantage in darkness). Even Great Old Ones may hesitate."},
  {n:"Command Life", a:"Action", sp:15, d:"1 day", t:"Command plants, animals, humans and supernatural creatures within 100 miles. Lower beings get no save and can't refuse your summons."},
@@ -86,6 +95,7 @@
  {n:"Moonlight Merge", up:true, a:"Bonus Action", sp:0, d:"Instant", t:"Dissolve into crimson light and appear anywhere the moon shines."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Social modifiers each increase by 1."},
  {n:"Moon Phases", a:"Action", sp:0, d:"1 day", t:"Choose the moon over the world. Blood: the Spirit World merges with reality. Crimson: dark magic deals four extra dice. Silver: Crimson powers fail. Full: life flourishes and emotions calm. Waning: darkness deepens."},
  {n:"Cosmic Summoning", a:"Action", sp:0, d:"Varies", t:"Call truly terrifying beings from the cosmos."},
  {n:"Eternal Beauty and Life", a:"Passive", sp:0, d:"Always", t:"You live forever. As an Action, create or alter life, heal anything, cleanse corruption, or add or remove centuries of life."},

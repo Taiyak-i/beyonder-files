@@ -1,18 +1,20 @@
 ({
 9: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind and Magic modifiers each increase by 1."},
  {n:"Eyes of Mystery Prying", a:"Passive", sp:0, d:"Always", t:"Your eyes see the hidden: you see through Sequence 9–7 illusions and dream effects automatically, see the glow of magic on items, and can tell whether a creature is a Beyonder. Seeing something forbidden forces a DC 12 Mind save or you lose 1d6 Sanity."},
  {n:"Knowledge Pursuit", a:"Passive", sp:0, d:"Each long rest", t:"Knowledge chases you. After each long rest, roll a d6: on a 6, the GM gives you one useful piece of knowledge; on a 1, an unwanted flood of information costs you 1d4 Sanity."},
- {n:"Broad Mysticism", a:"Passive", sp:0, d:"Always", t:"You gain +1 Magic, and you know the basics of magic, witchcraft, astrology, cards, pendulums, scrying and rituals."},
+ {n:"Broad Mysticism", a:"Passive", sp:0, d:"Always", t:"You know the basics of magic, witchcraft, astrology, cards, pendulums, scrying and rituals."},
  {n:"Spirit Contract", a:"Ritual (10 min)", sp:1, d:"Until dismissed", t:"Summon a Spirit World creature and make a contract with it as a messenger or helper (AC 12, 10 HP)."},
  {n:"Spirit Vision", a:"Bonus Action", sp:1, d:"10 minutes", t:"See spirits, auras, and a creature's health and emotions within 30 ft."},
  {n:"Invisible Barrier", a:"Action", sp:1, d:"1 minute", t:"With powders, sprays and a quick incantation, raise a barrier around a 10-ft area: allies inside gain +2 AC."},
  {n:"Portrait Spell", a:"Action", sp:1, d:"Instant", t:"A small spell guides your hand to sketch a face you saw perfectly."}
 ],
 8: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Constitution or +1 Dexterity (your choice)."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
  {n:"Combat Prying", a:"Passive", sp:0, d:"Always", t:"You're proficient with simple weapons, and your unarmed strikes deal 1d6 damage. After watching a fighting style for one round, you gain +1 to hit against creatures using it."}
 ],
 7: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Spellcasting", a:"Passive", sp:0, d:"Always", t:"You build spells from your knowledge. Each spell below takes an Action and 2 SP, plus focus, a symbol or incantation, and a material component such as a powder. With practice you can skip steps."},
  {n:"Spell: Scene Depiction", a:"Action", sp:2, d:"1 minute", t:"Show others something you saw, as an image in a mirror or a cloud of powder."},
  {n:"Spell: Soul Summoning", a:"Action", sp:2, d:"10 minutes", t:"Call a spirit and speak with it."},
@@ -30,6 +32,7 @@
  {n:"Prying Study", a:"Action", sp:2, d:"Permanent", t:"Pry into special blood, a lingering aura, a Sealed Artifact or a power to learn its symbol and build a new spell from it. Make a DC 15 Mind check; if you fail by 5 or more, you lose 1d10 Sanity."}
 ],
 6: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
  {n:"Scroll Making", a:"Ritual (10 min)", sp:2, d:"Until used", t:"Write a spell you know onto a scroll. You can carry up to your Mind modifier + proficiency bonus in scrolls."},
  {n:"Burn Scroll", a:"Bonus Action", sp:0, d:"Instant", t:"Chant and burn a scroll to cast its spell instantly, with no other cost."},
  {n:"Scroll: Secret Voice", a:"Bonus Action", sp:0, d:"1 hour", t:"Link up to 5 creatures within 150 ft so they can talk mind to mind."},
@@ -42,6 +45,7 @@
  {n:"Scroll: Sun", a:"Bonus Action", sp:0, d:"Instant", t:"Holy light purifies a 20-ft area: undead take 4d6 radiant damage, and corruption ends."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Starlight Cage", a:"Action", sp:4, d:"Until it breaks free", t:"Starlight streams down and hardens into amber around a creature within 120 ft (Dexterity save). On a failure it's restrained, making a Strength save at the end of each turn to break out."},
  {n:"Star Pillar", a:"Action", sp:4, d:"Instant", t:"A 20-ft-wide pillar of starlight within 120 ft: 6d6 force damage (Constitution save for half). Objects inside crumble."},
  {n:"Stellar Self", a:"Reaction", sp:4, d:"Instant", t:"When you're hit, shatter into starlight: take half damage and reappear up to 60 ft away."},
@@ -55,6 +59,7 @@
  {n:"Myopia", a:"Reaction", sp:2, d:"Instant", t:"Dull your eyes to avoid an effect that works through sight."}
 ],
 4: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Mind modifiers each increase by 1."},
  {n:"Mystical Re-enactment", a:"Passive", sp:0, d:"Always", t:"You turn mystical knowledge into magic. You know 3 Re-enactment spells and learn more as you witness mystical events. Each costs 6 SP. Rare knowledge adds two damage dice; re-enacting a god's battle risks a DC 20 Mind save or 4d10 Sanity loss."},
  {n:"Re-enactment: Feast of Betrayal", a:"Action", sp:6, d:"Instant", t:"A creature's own belongings turn on it: 8d8 damage (Dexterity save for half)."},
  {n:"Re-enactment: Chess Game of Time", a:"Action", sp:6, d:"1 minute", t:"Time flows differently for a creature (Mind save): it moves at half speed and can't take reactions."},
@@ -78,6 +83,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Become a cracked black mass covered in cold eyes. Creatures within 60 ft make a Mind save at the start of their turns or take 6d8 psychic damage from a storm of knowledge. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
  {n:"Mystery Prying", a:"Action", sp:8, d:"Instant", t:"Pry into a secret, a being, or fate. The GM answers one question truthfully. Bigger secrets about stronger beings can cost up to 3d10 Sanity."},
  {n:"Clairvoyance", a:"Bonus Action", sp:8, d:"Instant", t:"Foresee the likely result of a choice, or replay a past event that happened here."},
  {n:"Advancement Sense", a:"Passive", sp:0, d:"Always", t:"You sense when your chance to advance has come."},
@@ -88,6 +94,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Magic modifiers each increase by 1."},
  {n:"Informatization", a:"Bonus Action", sp:10, d:"1 minute", t:"Become a stream of information. You pass through any obstacle and are immune to damage, except from powers that break information (such as Tyrant thunder)."},
  {n:"Knowledge Shape", a:"Bonus Action", sp:10, d:"1 minute", t:"While in information form, add knowledge to reshape yourself into a dragon or a cluster of spells that casts one spell on its own each turn."},
  {n:"Information Sight", a:"Passive", sp:0, d:"Always", t:"You see through illusions and spot the weak point or exit of any seal or maze."},
@@ -102,6 +109,7 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete information serpent or giant eye (no Sanity cost). You can cast two spells per turn and are immune to non-information damage."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
  {n:"Knowledge Emperor", a:"Passive", sp:0, d:"Always", t:"You draw on all the information in the Spirit World: once a day, ask the GM any question about the world. You can also influence the Seven Lights."},
  {n:"Power Fusion", a:"Action", sp:15, d:"Instant", t:"Fuse two powers you understand into your stream and use them together, even two Angel-level attacks."},
  {n:"Formula Artifact", a:"Ritual (1 day)", sp:15, d:"Permanent", t:"Turn a potion formula into a powerful artifact."},
@@ -114,6 +122,7 @@
  {n:"Pry into Gods", a:"Action", sp:15, d:"Instant", t:"Pry into a True God's or Great Old One's secret. You lose 4d10 Sanity."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Magic modifiers each increase by 1."},
  {n:"Digital World", a:"Action", sp:0, d:"Varies", t:"Give digital things real power, or build a digital world and erase it at will."},
  {n:"Backup", a:"Reaction", sp:0, d:"Instant", t:"When you die, restore yourself from a backup. Each backup leaves a small flaw that can be exploited."},
  {n:"Copy, Delete, Revise", a:"Action", sp:0, d:"Varies", t:"Copy, delete or revise any information. You know every potion formula."},

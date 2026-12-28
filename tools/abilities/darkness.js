@@ -1,5 +1,6 @@
 ({
 9: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
  {n:"Spirit Vision", a:"Bonus Action", sp:1, d:"10 minutes", t:"See spirits and auras within 30 ft. Unlike a Seer's, it can't read health or injuries."},
  {n:"High Spirituality", a:"Passive", sp:0, d:"Always", t:"You have advantage on checks to sense spiritual things."},
  {n:"Divination", a:"Ritual (10 min)", sp:1, d:"Instant", t:"Ask one question with a DC 15 Magic check. Your divination is weaker than a Seer's."},
@@ -7,15 +8,17 @@
  {n:"Nocturnality", a:"Passive", sp:0, d:"Always", t:"You have darkvision out to 120 ft (it works even in magical darkness) and need only 4 hours of rest a day. At night or in darkness, you gain +1 to attack rolls and Mind saves and can't be surprised."}
 ],
 8: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength and Dexterity modifiers each increase by 1."},
  {n:"Midnight Poems", a:"Passive", sp:0, d:"Always", t:"You cast the poems below by reciting verses about the night. A creature covering its ears has advantage on the save, but each time you repeat a poem on the same creature, it loses that advantage."},
  {n:"Tranquilize", a:"Action", sp:1, d:"Instant", t:"Calm a creature within 30 ft: it stops being charmed, frightened or enraged and regains 1d6 Sanity. A Beyonder who has lost control reacts violently instead, revealing itself."},
  {n:"Lullaby", a:"Action", sp:1, d:"10 minutes", t:"Up to 4 creatures within 30 ft make a Mind save or fall asleep; they wake if they take damage. Those who succeed can't take reactions until your next turn."},
  {n:"Pacify", a:"Action", sp:1, d:"Until the end of its next turn", t:"Drain a creature's will (Mind save). On a failure, it's incapacitated, limp and unresponsive."},
  {n:"Fear", a:"Action", sp:1, d:"Until the end of its next turn", t:"Fill a creature within 30 ft with horror (Mind save). On a failure, it's frightened of you."},
- {n:"Night Watch Training", a:"Passive", sp:0, d:"Always", t:"You gain +1 Strength and +1 Dexterity, proficiency with firearms and Athletics,, and you climb at full speed."},
- {n:"Nocturnality", up:true, a:"Passive", sp:0, d:"Always", t:"At night or in darkness, you also gain +1 Strength and +1 damage on melee hits."}
+ {n:"Night Watch Training", a:"Passive", sp:0, d:"Always", t:"You gain proficiency with firearms and Athletics, and you climb at full speed."},
+ {n:"Nocturnality", up:true, a:"Passive", sp:0, d:"Always", t:"At night or in darkness, you also deal +1 damage on melee hits."}
 ],
 7: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Silent Poems", a:"Passive", sp:0, d:"Always", t:"You can recite Midnight Poems by vibrating the air with spirituality, so they work even while you're gagged or silenced."},
  {n:"Nightmare State", a:"Passive", sp:0, d:"While asleep", t:"When you sleep, your soul roams a 1-mile area and sees nearby dreams as glowing ovals. You're unaware of your body while roaming."},
  {n:"Dream Entry", a:"Action", sp:2, d:"Until you leave", t:"While roaming, enter a dream you can see."},
@@ -26,6 +29,7 @@
  {n:"Nightmare Limbs", a:"Bonus Action", sp:2, d:"1 minute", t:"Grow tentacle-like limbs from your back. You get two extra attacks each turn with 10-ft reach (1d8 bludgeoning each). The limbs are your flesh, so damage to them damages you."}
 ],
 6: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Spirit Sight", up:true, a:"Passive", sp:0, d:"Always", t:"You see spirits without using Spirit Vision, and your rituals take half the usual time."},
  {n:"Requiem", a:"Action", sp:3, d:"1 minute", t:"Put a creature's spirit to sleep within 60 ft (Mind save; spirits and undead have disadvantage). On a failure it moves at half speed and can't take reactions; if it fails by 5 or more, it's paralyzed instead."},
  {n:"Soothing Requiem", a:"Action", sp:3, d:"Instant", t:"Ease an ally's emotional wounds: it regains 2d10 Sanity."},
@@ -34,6 +38,7 @@
  {n:"Sung Poems", up:true, a:"Passive", sp:0, d:"Always", t:"Sung Midnight Poems reach 30 ft farther. You only need 2 hours of rest a day."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Spirit Teeth", a:"Passive", sp:0, d:"Permanent", t:"Seal spirits you've defeated inside your teeth. You can hold up to 5, and only one of them can be at your own Sequence (none higher)."},
  {n:"Release Spirit", a:"Bonus Action", sp:0, d:"1 minute", t:"Tap a tooth to release a sealed spirit. It acts on your turn. You can direct 2 spirits at once."},
  {n:"Spirit: Terror Banshee", a:"Bonus Action", sp:4, d:"Instant", t:"A rotting, eagle-winged spirit screams in a 60-ft radius: 6d6 psychic damage, and creatures are frightened (Mind save for half and not frightened)."},
@@ -44,6 +49,7 @@
  {n:"Dream Invasion", up:true, a:"Action", sp:2, d:"Until you leave", t:"Your slow Dream Invasion now reaches 600 ft."}
 ],
 4: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Constitution modifiers each increase by 1."},
  {n:"Bloodline Power", a:"Passive", sp:0, d:"Permanent", t:"The divine bloodline used in your ritual grants one power for dealing with spirits, chosen with the GM. Example: spirits you command deal an extra 2d8 damage, or you can't be possessed."},
  {n:"Night Domain", a:"Action", sp:6, d:"1 minute", t:"Darkness pours out 60 ft around you. Enemies inside take 4d8 necrotic damage each turn and have disadvantage on attacks and saves. You and your spirits gain +2 to attacks and AC, and negative effects on you end when it forms. It can swallow half the damage of a lightning storm."},
  {n:"Hair Entanglement", a:"Action", sp:6, d:"1 minute", t:"Countless cold hairs bind up to 3 creatures within 120 ft (Strength save or restrained). A restrained creature makes a Mind save each turn or falls asleep."},
@@ -58,6 +64,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Release an incomplete form. You resist all damage, and creatures that see you make a Mind save or are frightened and lose 1d10 Sanity. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Bone Sword", a:"Bonus Action", sp:8, d:"1 minute", t:"Summon a bone sword carved with patterns of darkness. Melee hits deal 2d10 slashing + 6d8 necrotic damage."},
  {n:"Tide of Darkness", a:"Action", sp:8, d:"Instant", t:"Swing the Bone Sword to release a 60-ft line of darkness: 10d8 necrotic damage with no attack roll or save, unless a creature countered it before your turn. Objects it touches melt."},
  {n:"Nightmare World", a:"Action", sp:8, d:"10 minutes", t:"Pull everyone in a 1-mile area into your dream world. You move freely there, and their souls are shielded from corruption and madness."},
@@ -68,6 +75,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength and Dexterity modifiers each increase by 1."},
  {n:"Concealment", a:"Action", sp:10, d:"1 hour or until you end it", t:"Erase a creature within 10 miles from the world (Magic save if unwilling). It can't be sensed, it can barely affect the world, and the world can barely affect it."},
  {n:"Unspeakable Secret", a:"Action", sp:10, d:"Permanent", t:"Hide a secret so that no one can say it aloud, even if they work it out."},
  {n:"Veiled Area", a:"Action", sp:10, d:"1 day", t:"Enclose a 1-mile area so nothing inside can be seen or divined, even by Sequence 1 Angels."},
@@ -80,7 +88,8 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete eight-legged demon wolf with six hands (no Sanity cost). You make 6 attacks per turn (2d10 slashing + 2d10 necrotic each) and have 80 ft speed."}
 ],
 1: [
- {n:"Knight's Body", a:"Passive", sp:0, d:"Always", t:"You gain +4 Strength, +4 Dexterity, +4 Constitution, +4 AC and +20 ft speed."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength modifier increases by 1."},
+ {n:"Knight's Body", a:"Passive", sp:0, d:"Always", t:"You gain +4 AC and +20 ft speed."},
  {n:"Misfortune Curse", a:"Action", sp:15, d:"1 day", t:"A creature makes a Magic save or has disadvantage on all rolls. This works even on luck-based Beyonders of your Sequence."},
  {n:"National Misfortune", a:"Ritual (1 day)", sp:15, d:"One season", t:"Curse a whole nation with declining fortune, natural disasters and bad luck for every citizen."},
  {n:"Servant of Darkness", a:"Passive", sp:0, d:"At night", t:"At night, when you die you return a minute later from the nearest darkness. Each return lowers your maximum Sanity by 5. You resist necrotic damage."},
@@ -88,6 +97,7 @@
  {n:"Sword of Darkness", up:true, a:"Action", sp:8, d:"Instant", t:"Your Tide of Darkness now also brings despair (Mind save or incapacitated for 1 minute) and destruction (+5d10 necrotic damage)."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Total Concealment", a:"Action", sp:0, d:"Varies", t:"Hide or reveal anything. Divination about you always fails, and you can silence anyone who knows your secrets."},
  {n:"Concealed Worlds", a:"Action", sp:0, d:"Until released", t:"Drag creatures into a hidden world cut off from fate."},
  {n:"Dissolve into Darkness", a:"Action", sp:0, d:"Instant", t:"A creature dissolves into darkness: 20d12 necrotic damage (Constitution save for half)."},

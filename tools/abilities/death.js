@@ -1,17 +1,20 @@
 ({
 9: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Corpse-Hardened Body", a:"Passive", sp:0, d:"Always", t:"You resist cold and necrotic damage from corpses and decay, and mindless undead and spirits ignore you unless you attack them. Radiant damage and purification deal 2 extra damage to you."},
  {n:"Spirit Vision", a:"Bonus Action", sp:1, d:"10 minutes", t:"See spirits, auras and a creature's health within 30 ft."},
  {n:"Restless Dead Sight", a:"Passive", sp:0, d:"Always", t:"You always see evil spirits and wraiths within 30 ft, even without Spirit Vision."},
  {n:"Undead Knowledge", a:"Passive", sp:0, d:"Always", t:"You have advantage on checks about undead and corpses. An autopsy tells you the cause and time of death automatically."}
 ],
 8: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Strength or +1 Dexterity (your choice), and your Spirit Vision lasts 1 hour."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
+ {n:"Lasting Spirit Vision", a:"Passive", sp:0, d:"Always", t:"Your Spirit Vision lasts 1 hour."},
  {n:"Spirit Communication", a:"Action", sp:1, d:"10 minutes", t:"Talk with spirits within 60 ft."},
  {n:"Spirit Grab", a:"Action", sp:1, d:"Until the end of its next turn", t:"A helpful spirit grabs a creature within 60 ft (Strength save). On a failure, it's restrained."},
  {n:"Eye of Death", a:"Bonus Action", sp:1, d:"1 minute", t:"Your eyes turn gray, then colorless, as you find the weak point of an undead creature, a spirit or a Beyonder who has lost control. Your attacks against it are critical hits on a 19 or 20."}
 ],
 7: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Spirit Sense", a:"Passive", sp:0, d:"Always", t:"You sense hidden spirits within 60 ft, even with your eyes closed. Friendly spirits warn you of danger, so you can't be surprised."},
  {n:"Spirit Channeling", a:"Passive", sp:0, d:"Always", t:"You use spirits for the effects below. Each costs 2 SP plus any listed materials. You can command 2 spirits at once, plus 1 more for each Sequence you advance."},
  {n:"Spirit: Illusory Eye", a:"Action", sp:2, d:"10 minutes", t:"An unblinking spirit eye scouts a spot up to 1 mile away. You see what it sees."},
@@ -23,6 +26,7 @@
  {n:"Eye of Death", up:true, a:"Bonus Action", sp:1, d:"1 minute", t:"Against undead, your Eye of Death now gives critical hits on an 18–20."}
 ],
 6: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
  {n:"Language of the Dead", a:"Action", sp:3, d:"Instant", t:"Speak a word of the dead at a creature within 60 ft (Magic save): 4d6 psychic damage to its spirit, ignoring armor and physical resistance, and it obeys one command on its next turn. Marionettes automatically fail, since they count as dead."},
  {n:"Raise Dead", a:"Action", sp:3, d:"1 hour", t:"Raise up to 3 corpses within 30 ft as mindless skeletons or zombies that obey you."},
  {n:"Command the Masterless", up:true, a:"Passive", sp:0, d:"Always", t:"You can take control of masterless undead of your Sequence or lower within 300 ft, up to 10 × your proficiency bonus."},
@@ -36,7 +40,8 @@
  {n:"Spirit World Knowledge", a:"Passive", sp:0, d:"Always", t:"You have advantage on checks about the Spirit World."}
 ],
 5: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +2 Dexterity and +10 ft speed. Once per turn you can move 30 ft as part of an attack. You sense creatures moving through the Spirit World within 1 mile."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
+ {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +10 ft speed. Once per turn you can move 30 ft as part of an attack. You sense creatures moving through the Spirit World within 1 mile."},
  {n:"Door to the Underworld", a:"Action", sp:4, d:"1 minute", t:"Summon the door within 120 ft. Its target makes a Strength save or is dragged through: it dies if it has 60 HP or fewer, otherwise it takes 6d6 necrotic damage. Creatures within 30 ft of the door move at half speed and make a Strength save or are grabbed (restrained). The door can also swallow poison gas or fog."},
  {n:"Internal Underworld", a:"Passive", sp:0, d:"Always", t:"Your body holds an army of up to 20 spirits. Evil spirits have advantage when they try to possess you."},
  {n:"Death Envoy", a:"Action", sp:4, d:"Instant", t:"A spirit stretches out of your brow and rips at a creature's spirit: 6d6 necrotic damage (Constitution save for half)."},
@@ -44,6 +49,7 @@
  {n:"Spirit: Pale Girl", a:"Passive", sp:0, d:"While commanded", t:"A pale girl's spirit joins you as a guardian. While she is one of your commanded spirits, you have advantage on saves against nightmares and powers that work through dreams."},
 ],
 4: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Undying", a:"Passive", sp:0, d:"Always", t:"Bludgeoning, piercing and slashing damage can't take you below 1 HP unless your body is completely destroyed. You resist necrotic damage."},
  {n:"Reincarnation", a:"Passive", sp:0, d:"Always", t:"You don't age. Every 60 years you die and revive, losing all memories; your Sanity resets to full, but your maximum Sanity drops by 5 each time."},
  {n:"Underworld Seal", a:"Action", sp:6, d:"Until retrieved", t:"Seal an object, even a Sealed Artifact, in the Underworld. Its side effects stop while it's stored there."},
@@ -56,6 +62,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Release an incomplete form. You resist all damage, and creatures within 30 ft lose 1d10 HP at the start of their turns, which heals you. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
  {n:"The Dead Can't Die", a:"Passive", sp:0, d:"Always", t:"You're immune to all damage except radiant, force and purifying powers (such as Sun or Tyrant powers)."},
  {n:"Death Gaze", a:"Passive", sp:0, d:"Always", t:"A creature that meets your eyes within 300 ft makes a Constitution save. On a failure it drops to 0 HP if it has 100 HP or fewer; otherwise it takes 10d8 necrotic damage. Godlike beings take half. Creatures you look at without meeting your eyes take 2d8 necrotic damage each turn."},
  {n:"River Styx", a:"Passive", sp:0, d:"Always", t:"Near the Styx you can float on it and draw on its power: your necrotic damage gains an extra 2d8."},
@@ -67,6 +74,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind and Magic modifiers each increase by 1."},
  {n:"Absolute Death", a:"Action", sp:10, d:"Instant", t:"Strip life from a 300-ft area: 12d10 necrotic damage (Constitution save for half). Creatures killed can't be resurrected or saved by substitutes (History-based resurrection still works)."},
  {n:"Nation of the Dead", a:"Action", sp:10, d:"1 hour", t:"A pale domain of death spreads 10 miles. Creatures with 30 HP or fewer die and rise as your undead; others take 4d10 necrotic damage each hour (godlike beings 2d10)."},
  {n:"Death Consul", a:"Passive", sp:0, d:"Always", t:"When you die, you keep acting at 0 HP until destroyed by special means. For each day you stay dead, you lose 1d10 Sanity."},
@@ -78,6 +86,7 @@
  {n:"Pale Fire Breath", a:"Action", sp:10, d:"Instant", t:"In Feathered Serpent form, breathe pale fire in a 120-ft cone: 12d10 necrotic + fire damage (Dexterity save for half)."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
  {n:"Pale World", a:"Action", sp:15, d:"1 minute", t:"Drain all color from a 1-mile area. Beyonder powers inside deal half damage (color-based powers fail completely), objects and effects wither, and enemies take 6d10 necrotic damage each turn."},
  {n:"Soul Pull", a:"Action", sp:15, d:"Instant", t:"Pull a creature's spirit out of its body (Magic save). On a failure it dies; on a success it takes 15d10 necrotic damage and is confused for 1 minute."},
  {n:"Sovereign of Spirits", a:"Passive", sp:0, d:"Always", t:"Creatures with souls within 60 ft have disadvantage on saves against your powers."},
@@ -86,6 +95,7 @@
  {n:"Feathered Seal", a:"Action", sp:15, d:"Until released", t:"A feathered serpent symbol flies at a creature with no attack roll (Magic save). On a failure it's sealed: petrified and powerless."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Magic modifiers each increase by 1."},
  {n:"Conceptual Death", a:"Action", sp:0, d:"Instant", t:"Kill a concept: a creature's life, memories, connections or characteristics, or a Fool's link to history. Killing a substitute or Marionette kills the real body."},
  {n:"Pallor", a:"Action", sp:0, d:"1 hour", t:"Freeze a creature's mind, will and powers into deathly stillness (no save below Sequence 0). Sun purification counters it."},
  {n:"Endpoint", a:"Passive", sp:0, d:"Always", t:"You are the final destination of all life and rule the Underworld and the Styx."},

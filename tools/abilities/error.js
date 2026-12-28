@@ -1,10 +1,12 @@
 ({
 9: [
- {n:"Quick Hands", a:"Passive", sp:0, d:"Always", t:"You gain +1 Dexterity, proficiency with daggers and short swords (they deal +1 damage in your hands), and advantage on sleight-of-hand checks."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Mind modifiers each increase by 1."},
+ {n:"Quick Hands", a:"Passive", sp:0, d:"Always", t:"You gain proficiency with daggers and short swords (they deal +1 damage in your hands), and advantage on sleight-of-hand checks."},
  {n:"Treasure Sense", a:"Passive", sp:0, d:"Always", t:"You sense valuable items within 30 ft, even inside drawers or boxes, though not their exact spot. Because you sense what people carry, a hidden creature carrying valuables can't hide from you."},
  {n:"Pickpocket", a:"Action", sp:0, d:"Instant", t:"Steal a small item from a creature within 5 ft. Make a Dexterity check against 10 + the target's Mind modifier. On a success, it doesn't notice."}
 ],
 8: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Swindler's Charm", a:"Passive", sp:0, d:"Always", t:"People tend to like and believe you. You gain +2 on Social checks and +5 ft speed."},
  {n:"Slippery", a:"Reaction", sp:0, d:"Instant", t:"When a ranged attack targets you, dodge aside and add +2 to your AC against it."},
  {n:"Eloquence", a:"Action", sp:1, d:"1 hour", t:"A creature that can hear you makes a Mind save against your Beyonder DC. On a failure, it believes one plausible statement you make."},
@@ -14,17 +16,20 @@
  {n:"Spiritual Theft", up:true, a:"Action", sp:0, d:"Instant", t:"Steal a mystical or spiritual object within 15 ft that nobody is wearing, even one buried in dirt or locked in a box."}
 ],
 7: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
  {n:"Decryption", a:"Action", sp:2, d:"Instant", t:"From clues you actually have, work out the truth behind a mystery or predict what will happen next. Make a Mind check against a DC the GM sets (usually 12–18). It isn't divination: without real evidence it fails."},
  {n:"Crack the Code", a:"Action", sp:2, d:"Instant", t:"Decrypt one illusion, dream, code, enemy hiding place, or the activation words of a charm or Sealed Artifact. Make a Mind check against its DC. If you roll 25 or higher, something powerful may notice you."},
  {n:"Clue Finder", up:true, a:"Passive", sp:0, d:"Always", t:"You have advantage on checks to find traps, hidden doors, clues and tracks."}
 ],
 6: [
- {n:"Thief's Body", a:"Passive", sp:0, d:"Always", t:"You gain +1 Strength or +1 Dexterity (your choice), and advantage on saves against mental corruption."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
+ {n:"Thief's Body", a:"Passive", sp:0, d:"Always", t:"You have advantage on saves against mental corruption."},
  {n:"Power Theft", a:"Action", sp:3, d:"10 minutes", t:"A creature within 150 ft makes a Magic save. On a failure, you steal one of its Beyonder powers and can use it skillfully. You pick the power if you know its abilities; otherwise it's random. The victim can't use that power for 12 hours. Targets above Sequence 6 have advantage on the save."},
  {n:"Sleight of Distance", a:"Action", sp:1, d:"Instant", t:"Steal an object from, or plant one on, a creature within 150 ft (you can even steal a flame). Make a Dexterity check against 10 + its Mind modifier. Objects nobody owns need no check."},
  {n:"Treasure Sense", up:true, a:"Passive", sp:0, d:"Always", t:"You now sense valuables within 150 ft, along with their rough value and type. Only concealment powers can hide treasure from you."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
  {n:"Theft of Heavenly Secrets", a:"Action", sp:4, d:"1 hour", t:"Pose as a follower of a god you know. You can perform its rituals, make its charms and slip past protections tuned to its faithful. Make a Social check: DC 15, or DC 20 against wise gods."},
  {n:"Prepared Theft", a:"Bonus Action", sp:4, d:"Until end of turn", t:"Spend extra time on an incantation or preparation during combat to gain one extra stolen power for this round."},
  {n:"Dream Theft", a:"Action", sp:4, d:"Instant", t:"Steal the last dream of a sleeping creature within 300 ft and store it, or plant a scene in its next dream. The creature has disadvantage on its next decision related to that scene. This also disrupts dream divination."},
@@ -36,6 +41,7 @@
  {n:"See Through Illusions", up:true, a:"Passive", sp:0, d:"Always", t:"You automatically see through illusions created by Sequence 5 or lower."}
 ],
 4: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Worm Body", a:"Passive", sp:0, d:"Always", t:"Much of your body is made of Worms of Time. You take half damage from attacks, except critical hits, which strike something vital."},
  {n:"Parasitism", a:"Action", sp:6, d:"Until you leave", t:"Latch onto a creature you touch (Magic save). While inside it you can't be targeted, regain 2d8 HP per hour, see what it sees, and divination aimed at you hits it instead. After 1 hour you hear its thoughts; after 1 day you can take over its body. When you leave, steal one item, memory or power from it."},
  {n:"Avatars", a:"Action", sp:6, d:"Until reabsorbed", t:"Split off up to 3 Avatars. Each has half your maximum HP. An Avatar is built from a Beyonder characteristic you have already consumed below your current Sequence, and it has the powers of that Sequence; you can't make more Avatars of a Sequence than characteristics of it you've consumed (one Sequence 5 characteristic means at most one Sequence 5 Avatar). They act on their own but share senses and stolen powers with you. Feeding them Error characteristics makes them stronger."},
@@ -46,6 +52,7 @@
  {n:"Worm Charms and Bullets", a:"Action", sp:6, d:"Until used", t:"Painfully split off worms to make a charm (store one of your powers for an ally to use) or a bullet (+4d8 necrotic on a hit)."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Deceit", a:"Action", sp:8, d:"1 hour", t:"A creature within 1,000 ft makes a Mind save with disadvantage. On a failure, it believes everything you say and has disadvantage on checks to notice your tricks."},
  {n:"Deceiving Rules", a:"Action", sp:8, d:"Varies", t:"Trick a natural law or a power's rules. Examples: redirect someone's teleport, keep a lantern burning for a week without fuel, slip past a Sealed Artifact's condition, or extend a killing blow to a target's doubles. The GM sets a Magic check DC."},
  {n:"Weakness Sight", up:true, a:"Passive", sp:0, d:"Always", t:"When you see a creature, you learn its weakest save and one weakness. You also sense when rules or order shift within 1,000 ft."},
@@ -56,6 +63,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind and Magic modifiers each increase by 1."},
  {n:"Loophole", a:"Reaction", sp:10, d:"Instant", u:"Proficiency bonus/long rest", t:"When a power, prophecy or rule would affect you, find the loophole in it: you automatically succeed on the save or avoid the effect."},
  {n:"Fate Sense", a:"Passive", sp:0, d:"Always", t:"You sense plans made against you and can't be surprised."},
  {n:"Plant an Error", a:"Action", sp:10, d:"1 day", t:"Plant an error in a creature's fate: one specific thing fails to happen to it, such as being noticed or being helped. You can also push a prophecy back by a day."},
@@ -70,6 +78,7 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Your Worm of Time form is complete and costs no Sanity. You resist all damage, and once per form you can undo all the damage you took last turn."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind modifier increases by 1."},
  {n:"Lifespan Theft", a:"Action", sp:15, d:"Permanent", t:"A creature within 100 miles makes a Constitution save. On a failure it ages 2d10 years, and you gain that many years of life."},
  {n:"Time Theft", a:"Action", sp:15, d:"1 minute", t:"Steal time from a creature or process: it moves at half speed and gets only one action or bonus action per turn. Return the time later to undo a change."},
  {n:"Greater Theft", a:"Action", sp:15, d:"Varies", t:"Steal an anchor, an authority with all its powers, a Uniqueness, or any distance you can perceive. Creatures below Sequence 1 make the Magic save with disadvantage."},
@@ -80,6 +89,7 @@
  {n:"Endless Loopholes", up:true, a:"Free", sp:0, d:"Instant", u:"1/day", t:"Ignore one time limit or requirement placed on you."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Mind and Magic modifiers each increase by 1."},
  {n:"Error", a:"Action", sp:0, d:"Varies", t:"Plant or fix an error in anything that has a weakness, contradiction or incomplete rule. Targets have disadvantage on saves against it."},
  {n:"Evasion", a:"Reaction", sp:0, d:"Instant", t:"Avoid one attack or effect completely: step out of reality, let your shadow take it, or turn it on another attacker."},
  {n:"Bug in Reality", a:"Passive", sp:0, d:"Always", t:"Attacks you make on a target's substitute or projection hit its real body. A lie a creature admits to becomes true. You can travel through others' dreams."},

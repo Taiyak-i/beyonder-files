@@ -1,6 +1,7 @@
 ({
 9: [
- {n:"Assassin's Body", a:"Passive", sp:0, d:"Always", t:"You gain +1 Dexterity and +10 ft speed."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Constitution modifiers each increase by 1."},
+ {n:"Assassin's Body", a:"Passive", sp:0, d:"Always", t:"You gain +10 ft speed."},
  {n:"Body Control", a:"Bonus Action", sp:0, d:"10 minutes", t:"Slow your heartbeat and breathing so you seem dead, or hold your breath."},
  {n:"Feather Fall", a:"Passive", sp:0, d:"Always", t:"You take no damage from falls of up to 60 ft."},
  {n:"Glide", a:"Reaction", sp:0, d:"While falling", t:"Float down like a feather: fall only 60 ft per round and drift up to 30 ft sideways."},
@@ -9,14 +10,16 @@
  {n:"Shadow Concealment", a:"Bonus Action", sp:1, d:"While you stay in shadow", t:"Hide inside darkness or a shadow. You're invisible while in it, as long as you move no more than half your speed."}
 ],
 8: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Constitution and +5 ft speed."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
+ {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +5 ft speed."},
  {n:"Instigation", a:"Action", sp:1, d:"Its next turn", t:"Stir up the violent desires of a creature within 30 ft (Mind save). On a failure, on its next turn it acts on a violent impulse, such as attacking someone nearby."},
  {n:"Read Desires", a:"Passive", sp:0, d:"Always", t:"You sense the emotions, desires and malice of creatures within 30 ft, and you seem trustworthy: advantage on Social checks to gain someone's trust."},
  {n:"Planting Thoughts", a:"Action", sp:1, d:"1 day", t:"After talking with a creature, plant an idea in its head (Mind save). Within a day it acts on it (starts a fight, commits a crime, believes a lie) and never suspects you."}
 ],
 7: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Becoming a Witch", a:"Passive", sp:0, d:"Permanent", t:"You become female. If you keep up a male identity, you lose 1d4 Sanity each week you maintain it."},
- {n:"Charm", a:"Passive", sp:0, d:"Always", t:"You grow more beautiful and alluring: +1 Social and advantage on Social checks to charm or persuade."},
+ {n:"Charm", a:"Passive", sp:0, d:"Always", t:"You grow more beautiful and alluring, with advantage on Social checks to charm or persuade."},
  {n:"Black Flame Weapon", a:"Bonus Action", sp:2, d:"1 minute", t:"Coat a weapon in black flame that burns spirits and can't be put out with water. Hits deal an extra 1d8 necrotic damage; once, you can detonate the flame inside a target for an extra 2d8 necrotic."},
  {n:"Black Flame Ball", a:"Action", sp:2, d:"Instant", t:"Throw a compressed ball of black flame at a point within 60 ft: 3d6 necrotic damage in a 5-ft radius (Dexterity save for half). Spirits take double damage."},
  {n:"Erase Traces", a:"Action", sp:2, d:"Instant", t:"Burn away your blood, hair and fingerprints so nobody can track or curse you through them."},
@@ -35,6 +38,7 @@
  {n:"Divination Jamming", a:"Action", sp:2, d:"1 hour", t:"Make another creature's divination fail."}
 ],
 6: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Binding Threads", a:"Action", sp:3, d:"1 minute", t:"Spin near-invisible silk from your hair to bind a creature within 60 ft (Strength save or restrained). It also makes a Mind save or is overwhelmed with pleasure and incapacitated until the end of its next turn."},
  {n:"Tripwires", a:"Action", sp:1, d:"1 day", t:"String threads across an area. You know the size and direction of anything that breaks them."},
  {n:"Healing Cocoon", a:"Action", sp:3, d:"Until you leave", t:"Wrap yourself in a silk cocoon: +5 AC, and you regain 2d8 HP each round, but you can't act."},
@@ -50,6 +54,7 @@
  {n:"Mirror Substitute", up:true, a:"Reaction", sp:2, d:"Instant", t:"When your Mirror Substitute triggers, you also regain 2d8 HP."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Living Hair", a:"Passive", sp:0, d:"Always", t:"Your hair is a weapon: attack with it at 10-ft reach for 1d8 piercing + 1d8 fire damage. Scars and minor wounds vanish overnight."},
  {n:"Hair Parry", a:"Reaction", sp:0, d:"Instant", t:"Deflect a bullet or other projectile with your hair: reduce its damage by 3d8."},
  {n:"Disease", a:"Action", sp:4, d:"1 minute", t:"Release germs in a 100-ft radius that drift with the wind. Each round creatures make a Constitution save. After 1 failure they're poisoned (fever), after 2 they take 3d6 poison damage each round, after 3 they drop to 0 HP. Fire kills the germs, undead can't catch them, and you're immune."},
@@ -63,6 +68,7 @@
  {n:"Mirror Eyes", a:"Bonus Action", sp:2, d:"1 minute", t:"Your eyes become mirrors: you see through smoke, dust and invisibility. Cameras and recordings never capture you."}
 ],
 4: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Magic modifiers each increase by 1."},
  {n:"Plague", a:"Action", sp:6, d:"1 hour", t:"Release one plague (only one at a time) up to 2 miles, carried by fog. Choose: Weakness (Strength and SP halved; even infects the dead), Stiffening (half speed, no reactions), or Organ Rot (8d8 necrotic damage each round, Constitution save for half). It only affects creatures with spirituality. Fire and frost clear it."},
  {n:"New Strain", a:"Ritual (1 week)", sp:6, d:"Permanent", t:"Research and invent a new plague with an effect you design with the GM."},
  {n:"Petrifying Hair", up:true, a:"Passive", sp:0, d:"Always", t:"A creature restrained by your hair makes a Constitution save each turn. After 2 failures it turns to stone."},
@@ -76,6 +82,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Become an incomplete Gorgon with hair like venomous snakes. Creatures that see you make a Mind save or are incapacitated by pleasure and pain for 1 round. When it ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
  {n:"Mirror Self", a:"Passive", sp:0, d:"Always", t:"You exist both inside and outside mirrors."},
  {n:"Fixed State", a:"Ritual (1 hour)", sp:8, d:"Permanent", t:"Fix your body in a Mirror Person so you stop aging."},
  {n:"Hold the Line", a:"Action", sp:8, d:"30 minutes", t:"Fix an ally's state: its HP can't drop below its current value."},
@@ -90,6 +97,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity and Magic modifiers each increase by 1."},
  {n:"Dreaded Name", a:"Passive", sp:0, d:"Always", t:"Creatures that hear your name make a Mind save or are frightened of you."},
  {n:"Catastrophe", a:"Action", sp:10, d:"1 minute", t:"Command a disaster over a 1-mile area: blizzard, hurricane, flood, earthquake, meteor, building collapse or stampede. Creatures take 12d10 damage (save for half)."},
  {n:"Collapse from Within", a:"Action", sp:10, d:"Instant", t:"Destabilize a creature's body or powers (Magic save): 12d10 force damage and its powers fail until its next turn. A Beyonder below half its Sanity loses control on the spot."},
@@ -101,6 +109,7 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete Gorgon (no Sanity cost) and summon a forest of venomous black snakes over 300 ft: 6d10 poison damage each round. You can survive a god descending for 1d2 minutes."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Dexterity modifier increases by 1."},
  {n:"Apocalypse", a:"Action", sp:15, d:"1 minute", t:"Bring an end to an area up to a city: 15d10 damage each round, and fate collapses so no rerolls or luck powers work inside."},
  {n:"National Disaster", a:"Ritual (1 hour)", sp:15, d:"Varies", t:"Trigger a disaster across a whole nation."},
  {n:"Inner Collapse", a:"Action", sp:15, d:"Instant", t:"A corrupted Beyonder's inner conflict explodes, and it loses control."},
@@ -111,6 +120,7 @@
  {n:"Archangel Witchcraft", up:true, a:"Passive", sp:0, d:"Always", t:"Your spells deal two extra damage dice, and your curses work through any connection, however faint."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social and Magic modifiers each increase by 1."},
  {n:"Chaos Vortex", a:"Action", sp:0, d:"Instant", t:"After causing a collapse, open a vortex of every color and possibility that shreds whatever it pulls in: 20d12 force damage (Magic save for half). You can blink through mirrors to surround a target with vortices."},
  {n:"Vortex Shield", a:"Reaction", sp:0, d:"Instant", t:"Use a chaos vortex to swallow one attack or voice."},
  {n:"Disease Incarnate", a:"Action", sp:0, d:"Varies", t:"Attach a disease to anything at any range. Your pathogens can infect True Gods."},

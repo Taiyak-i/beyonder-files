@@ -1,9 +1,10 @@
 ({
 9: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Constitution or +1 Strength (your choice)."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Singing", a:"Bonus Action", sp:1, d:"Concentration, 1 minute", t:"Sing a hymn. Allies within 30 ft who can hear you can't be frightened and gain +1 to attack rolls and +5 ft speed. Followers of the Sun also gain +1 to saves. When the song ends, you regain 1 SP."}
 ],
 8: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Sunshine", a:"Action", sp:1, d:"Instant", t:"Burst noon sunlight in a 15-ft radius within 30 ft. Undead and spirits take 4d8 radiant damage (Constitution save for half). Other creatures make a Constitution save or are blinded until your next turn."},
  {n:"Blessing", a:"Action", sp:1, d:"10 minutes", t:"Bless up to 3 creatures within 30 ft. They have advantage on saves against fear, cold, darkness and death effects, and deal +1d4 radiant damage to undead."},
  {n:"Daylight", a:"Free", sp:1, d:"1 hour", t:"You shed bright light in a 30-ft radius."},
@@ -13,7 +14,8 @@
  {n:"Sense Evil", a:"Passive", sp:0, d:"Always", t:"You sense undead and evil creatures within 60 ft."}
 ],
 7: [
- {n:"Hardy Body", a:"Passive", sp:0, d:"Always", t:"You gain +1 Constitution and advantage on saves against disease, poison and extreme heat or cold."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
+ {n:"Hardy Body", a:"Passive", sp:0, d:"Always", t:"You have advantage on saves against disease, poison and extreme heat or cold."},
  {n:"Sun Halo", a:"Bonus Action", sp:2, d:"1 minute", t:"A golden halo shines around you. Allies within 60 ft can't be frightened, and any evil spirit possessing them is driven out."},
  {n:"Holy Oath", a:"Free", sp:2, d:"Until your next turn", t:"Silently recite ancient words. You gain +2 to attack and damage rolls, and your hits deal an extra 1d6 fire or radiant damage."},
  {n:"Holy Light Summoning", a:"Action", sp:2, d:"Instant", t:"A beam of holy light strikes a 10-ft radius within 60 ft: 3d6 radiant damage, or 6d6 to undead (Dexterity save for half)."},
@@ -24,20 +26,22 @@
  {n:"Righteous Limits", a:"Passive", sp:0, d:"Always", t:"Your purification only gets its bonus damage against creatures that are actually evil; undead that aren't evil take normal damage. Sacrificial rituals you lead give double their usual benefit."}
 ],
 6: [
- {n:"Physical Enhancement", a:"Passive", sp:0, d:"Always", t:"You gain +1 Strength or +1 Constitution (your choice)."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Social modifier increases by 1."},
  {n:"Authentication", a:"Action", sp:3, d:"Instant", t:"Declare a document, formula or statement genuine or not. You learn the truth automatically."},
  {n:"Notarized Contract", a:"Ritual (10 min)", sp:3, d:"Until fulfilled", t:"Witness a contract before the gods. Anyone who breaks it or lies about it bursts into golden flame for 6d6 fire damage (Constitution save for half). A signer of Sequence 5 or lower gets no save and takes the full damage, and if it still means to break the contract after that, the flames return for 12d6 fire damage."},
  {n:"Amplification", a:"Reaction", sp:3, d:"Instant", t:"Declare 'God says it's effective!' An ally's power or attack deals 50% more damage, or its target makes the save with disadvantage."},
  {n:"Nullification", a:"Reaction", sp:3, d:"Instant", t:"Declare 'God says it's ineffective!' An enemy power within 60 ft deals half damage, or ends if you succeed on a Magic check against its DC."}
 ],
 5: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Light of Holiness", a:"Action", sp:4, d:"Instant", t:"Open your arms to the sky and call down a pillar of light, 10 ft in radius, within 120 ft: 8d6 radiant damage, or 16d6 to undead (Constitution save for half)."},
  {n:"Constant Sun Eyes", up:true, a:"Passive", sp:0, d:"Always", t:"Your Sun Eyes are always on, and your darkvision reaches 120 ft."},
  {n:"Purification Halo", a:"Bonus Action", sp:4, d:"Concentration, 1 minute", t:"A golden halo spreads 30 ft around you. Undead and evil creatures that start their turn in it take 3d6 radiant damage. Allies in it can't be frightened and gain 1d6 temporary HP at the start of each of their turns."},
  {n:"Bane of the Undead", up:true, a:"Passive", sp:0, d:"Always", t:"All your Sun spells deal one extra damage die."}
 ],
 4: [
- {n:"Sun Warrior", a:"Passive", sp:0, d:"Always", t:"You gain +2 Strength, +2 Constitution and +10 ft speed, and you can't be surprised."},
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength and Constitution modifiers each increase by 1."},
+ {n:"Sun Warrior", a:"Passive", sp:0, d:"Always", t:"You gain +10 ft speed, and you can't be surprised."},
  {n:"Purification", a:"Action", sp:6, d:"Instant", t:"Purify a creature or a 30-ft area within 300 ft: corruption, disease, curses, darkness and possession end. Undead and corrupted creatures take 8d8 radiant damage (Constitution save for half)."},
  {n:"Pure Body", a:"Passive", sp:0, d:"Always", t:"Nothing can take you over as a parasite or possess you."},
  {n:"Purify Characteristics", a:"Ritual (1 hour)", sp:6, d:"Permanent", t:"Cleanse a Sealed Artifact's mental pollution, split one characteristic from a set, or lower a willing or restrained Beyonder by one Sequence per hour."},
@@ -53,6 +57,7 @@
  {n:"Mythical Creature Form", a:"Bonus Action", sp:6, d:"1 minute", t:"Release an incomplete form of light. You resist all damage, and your radiant damage ignores resistance. When the form ends, make a DC 15 Mind save or lose 2d10 Sanity."}
 ],
 3: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Magic modifier increases by 1."},
  {n:"Code of Justice", a:"Passive", sp:0, d:"Always", t:"Write your personal code of justice in three sentences. Your powers deal two extra damage dice against creatures that break it. If you break it yourself, you lose 2d10 Sanity."},
  {n:"Justice Halo", a:"Action", sp:8, d:"1 hour", t:"A halo spreads up to 6 miles. Powers and items that follow your justice deal two extra damage dice; those that violate it deal half damage, or stop working on a failed Magic save. You can let friendly spirits through."},
  {n:"Judgment of Justice", a:"Action", sp:8, d:"1 minute", t:"Focus on one creature within 1,000 ft. Its powers that violate your justice stop working (Magic save). Angels don't get their higher-Sequence advantage on this save."},
@@ -64,6 +69,7 @@
  {n:"Hear Prayers", a:"Passive", sp:0, d:"Always", t:"You hear prayers that use your honorific name, and you can answer them."}
 ],
 2: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution and Magic modifiers each increase by 1."},
  {n:"Lord of Light", a:"Passive", sp:0, d:"Always", t:"You're immune to fire and radiant damage."},
  {n:"Shape Light", a:"Action", sp:10, d:"Instant", t:"Shape any light within 10 miles into one of your powers, using it from there."},
  {n:"Solar Envoy", a:"Bonus Action", sp:10, d:"1 minute", t:"Become a small sun. Creatures within 60 ft take 6d10 fire + radiant damage at the start of their turns (Constitution save for half). You resist necrotic, cold and poison damage, can't be corrupted, and burn away fog and other cover within 10 miles."},
@@ -74,6 +80,7 @@
  {n:"Mythical Creature Form", up:true, a:"Bonus Action", sp:0, d:"1 minute", t:"Become a complete Sunbird of golden flame (no Sanity cost). You have a flying speed of 120 ft and resist all damage, and creatures that touch you take 4d10 fire damage."}
 ],
 1: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Constitution modifier increases by 1."},
  {n:"Sustained by Faith", a:"Passive", sp:0, d:"Always", t:"While your church or order stands, you regain 20 HP at the start of each of your turns."},
  {n:"Holy Kingdom", a:"Action", sp:15, d:"1 hour", t:"Create a 10-mile domain of sunlight. Darkness and undead, even friendly ones, take 15d10 radiant damage each round inside it, and Darkness-pathway revivals fail."},
  {n:"Religious Fervor", a:"Action", sp:15, d:"1 hour", t:"Up to 100 followers become immune to darkness, filth and death effects."},
@@ -82,6 +89,7 @@
  {n:"Radiant Majesty", up:true, a:"Passive", sp:0, d:"Always", t:"Lower-Sequence holy warriors of the Sun bow before you, and your light ignores resistance and immunity to radiant damage."}
 ],
 0: [
+ {n:"Ability Increase", a:"Passive", sp:0, d:"Permanent", t:"Your Strength and Magic modifiers each increase by 1."},
  {n:"Inextinguishable Light", a:"Passive", sp:0, d:"Always", t:"If you're destroyed, you revive within a day anywhere light shines."},
  {n:"Wherever Light Shines", a:"Passive", sp:0, d:"Always", t:"You can act at any place where there is light."},
  {n:"Light of Destruction", a:"Action", sp:0, d:"Instant", t:"Deal 20d12 radiant damage to everything you choose in a lit area you can perceive."},
