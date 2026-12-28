@@ -29,6 +29,18 @@ A character's Sequence sets their character level and proficiency bonus.
 
 Max SP is **5 + (Magic modifier × level)**, starting at Sequence 9. A human has 0 SP, and a Sequence 0 god has unlimited SP.
 
+### Ability increases
+
+Each Sequence has an **Ability Increase** in its Beyonder abilities. Add it to your ability modifiers when you advance; the sheet doesn't add it for you. Every pathway gains the same total at the same pace:
+
+| Sequences | 9–7 | 6–5 | 4 | 3 | 2–1 | 0 | Total |
+|---|---|---|---|---|---|---|---|
+| Points gained | +4 | +2 | +2 | +1 | +3 | +2 | +14 |
+
+Which abilities rise depends on the pathway: fighting pathways favor Strength, Dexterity and Constitution, and mystic pathways favor Magic and Mind. No ability gains more than +5 over the whole climb, and every pathway gains at least +2 Magic.
+
+Temporary forms and transformations grant their own bonus while they last: +2 at Sequences 7–5, +4 at Sequences 4–3, and +6 at Sequences 2–0.
+
 ### Demigods
 
 From Sequence 4, the final max HP and max SP are both **50% higher**, rounded down.
